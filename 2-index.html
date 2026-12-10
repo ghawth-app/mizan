@@ -1,0 +1,1296 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ميزان — دليل القانون المصري: أسئلة وأجوبة مشروحة</title>
+<meta name="description" content="دليل عربي لأسئلة وأجوبة القانون المصري: جنائي، مدني، أحوال شخصية، تجاري، عمل، إيجار وعقاري، إداري، مع مواقف عملية في الاستيقاف والتفتيش، وقسم كيف تكون محامياً ناجحاً.">
+<meta name="theme-color" content="#0E2931">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0E2931;--teal:#12484C;--teal-2:#2B7574;--red:#861211;--bone:#E2E2E0;
+  --surface:#F1F1EF;--line:#CBCBC8;--ink:#0E2931;
+  --ink-soft:rgba(14,41,49,.78);--ink-faint:rgba(14,41,49,.55);
+  --ui:"IBM Plex Sans Arabic",system-ui,"Segoe UI",Tahoma,sans-serif;
+  --read:"Noto Naskh Arabic","IBM Plex Sans Arabic",serif;
+  --max:1120px;--radius:2px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bone);color:var(--ink);font-family:var(--ui);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:var(--teal);text-decoration:none}
+a:hover{color:var(--red)}
+::selection{background:rgba(134,18,17,.14)}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.topbar{background:var(--navy);color:var(--bone);border-bottom:1px solid rgba(226,226,224,.16);position:sticky;top:0;z-index:60}
+.topbar .wrap{display:flex;align-items:center;gap:18px;height:64px}
+.brand{display:flex;align-items:center;gap:11px;color:var(--bone);flex:0 0 auto}
+.brand:hover{color:#fff}
+.brand svg{display:block}
+.brand-name{font-weight:700;font-size:20px;letter-spacing:.5px;line-height:1}
+.brand-sub{display:block;font-size:10.5px;letter-spacing:.6px;color:rgba(226,226,224,.6);font-weight:400;margin-top:3px}
+.topnav{display:flex;gap:2px;margin-inline-start:auto;overflow-x:auto;scrollbar-width:none}
+.topnav::-webkit-scrollbar{display:none}
+.topnav a{color:rgba(226,226,224,.78);font-size:13.5px;font-weight:500;padding:9px 11px;white-space:nowrap;border-bottom:2px solid transparent}
+.topnav a:hover{color:#fff;border-bottom-color:var(--red)}
+.topnav a.on{color:#fff;border-bottom-color:var(--red)}
+.icon-btn{background:none;border:1px solid rgba(226,226,224,.25);color:var(--bone);width:36px;height:36px;border-radius:var(--radius);cursor:pointer;display:none;align-items:center;justify-content:center;flex:0 0 auto;font-size:16px;line-height:1}
+.hero{background:linear-gradient(160deg,var(--navy) 0%,var(--teal) 100%);color:var(--bone);padding:62px 0 44px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;inset-inline-start:-120px;bottom:-160px;width:420px;height:420px;border:1px solid rgba(226,226,224,.09);border-radius:50%}
+.hero .wrap{position:relative;z-index:1;max-width:900px}
+.eyebrow{font-size:12px;letter-spacing:2px;color:rgba(226,226,224,.62);margin:0 0 16px;display:flex;align-items:center;gap:10px;font-weight:500}
+.eyebrow:before{content:"";width:34px;height:1px;background:var(--red)}
+h1{font-size:clamp(28px,4.4vw,44px);line-height:1.28;margin:0 0 16px;font-weight:700;letter-spacing:-.2px}
+h1 .hl{color:#fff;display:inline-block;border-bottom:2px solid var(--red);padding-bottom:2px}
+.lede{font-family:var(--read);font-size:clamp(16px,2vw,19px);line-height:1.9;color:rgba(226,226,224,.86);margin:0 0 30px;max-width:62ch}
+.search{display:flex;align-items:center;gap:10px;background:var(--bone);border-radius:var(--radius);padding:6px 14px;box-shadow:0 10px 30px rgba(0,0,0,.18);max-width:620px}
+.search svg{flex:0 0 auto;color:var(--teal)}
+.search input{flex:1;border:0;background:none;outline:none;font-family:var(--ui);font-size:16px;color:var(--navy);padding:11px 0;min-width:0}
+.search input::placeholder{color:rgba(14,41,49,.45)}
+.search .clear{border:0;background:none;cursor:pointer;color:rgba(14,41,49,.5);font-size:19px;line-height:1;padding:4px;display:none}
+.search .clear:hover{color:var(--red)}
+.search-res{font-size:13px;color:rgba(226,226,224,.8);margin:12px 2px 0;min-height:18px}
+.search-res b{color:#fff;font-weight:600}
+.hero-meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:26px;font-size:12.5px;color:rgba(226,226,224,.62);letter-spacing:.3px}
+.hero-meta span{display:flex;align-items:center;gap:7px}
+.hero-meta span:before{content:"";width:4px;height:4px;background:var(--red);border-radius:50%}
+.tabbar{background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:64px;z-index:50}
+.tabbar .wrap{display:flex;gap:0;overflow-x:auto;scrollbar-width:none}
+.tabbar .wrap::-webkit-scrollbar{display:none}
+.tabbar a{padding:14px 15px 12px;font-size:13.5px;font-weight:500;color:var(--ink-soft);border-bottom:2px solid transparent;white-space:nowrap}
+.tabbar a:hover{color:var(--navy);border-bottom-color:var(--teal-2)}
+.tabbar a.on{color:var(--navy);border-bottom-color:var(--red);font-weight:600}
+main{padding:0 0 40px}
+.field{padding:56px 0 10px;border-bottom:1px solid var(--line)}
+.field:last-of-type{border-bottom:0}
+.field-head{margin-bottom:22px}
+.field-num{display:inline-block;font-size:11.5px;font-weight:600;color:var(--red);letter-spacing:2px;margin-bottom:8px}
+.field-head h2{font-size:clamp(22px,3vw,30px);margin:0;font-weight:700;letter-spacing:-.2px;line-height:1.35}
+.field-head p{margin:10px 0 0;color:var(--ink-soft);font-family:var(--read);font-size:16.5px;max-width:70ch}
+.qa-list{display:flex;flex-direction:column;gap:10px}
+.qa{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:border-color .18s}
+.qa:hover{border-color:var(--teal-2)}
+.qa.open{border-color:var(--teal)}
+.qa .q{width:100%;display:flex;align-items:flex-start;gap:14px;text-align:start;background:none;border:0;padding:17px 18px;cursor:pointer;font-family:var(--ui);color:var(--navy)}
+.q-index{font-family:var(--read);font-size:12.5px;color:var(--teal-2);font-weight:600;padding-top:4px;min-width:20px}
+.q-text{flex:1;font-size:16.5px;font-weight:600;line-height:1.6}
+.q-chev{flex:0 0 auto;color:var(--teal-2);transition:transform .2s;margin-top:3px}
+.qa.open .q-chev{transform:rotate(180deg)}
+.qa .a{display:none;padding:0 18px 20px}
+.qa.open .a{display:block;animation:fade .22s ease}
+@keyframes fade{from{opacity:0;transform:translateY(-3px)}to{opacity:1;transform:none}}
+.a-inner{border-top:1px solid var(--line);padding-top:16px}
+.a p{font-family:var(--read);font-size:17px;line-height:2;color:var(--ink);margin:0 0 13px}
+.a p:last-child{margin-bottom:0}
+.a ul{font-family:var(--read);font-size:17px;line-height:1.95;margin:0 0 13px;padding-inline-start:20px}
+.a li{margin-bottom:6px}
+.a strong{font-weight:600;color:var(--navy)}
+.basis{margin-top:16px;background:rgba(43,117,116,.07);border-inline-start:2px solid var(--teal-2);padding:11px 14px;font-size:13.5px;color:var(--ink-soft);line-height:1.75}
+.basis b{color:var(--teal);font-weight:600}
+.basis a{font-size:12.5px;border-bottom:1px dotted var(--teal-2)}
+.practice{margin-top:10px;border-inline-start:2px solid var(--red);padding:2px 14px;font-size:14px;color:var(--ink-soft);line-height:1.8}
+section.field{scroll-margin-top:132px}
+.practice b{color:var(--red);font-weight:600;font-size:13px;letter-spacing:.3px}
+</style>
+<style>
+.scen{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.scen-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.scen-card h3{margin:0 0 4px;font-size:17.5px;font-weight:600;line-height:1.5}
+.scen-card .tag{display:inline-block;font-size:11px;letter-spacing:1px;color:var(--red);font-weight:600;margin-bottom:10px}
+.scen-card dl{margin:0}
+.scen-card dt{font-size:11.5px;letter-spacing:1px;color:var(--teal);font-weight:600;margin-top:14px}
+.scen-card dd{margin:3px 0 0;font-family:var(--read);font-size:15.8px;line-height:1.9;color:var(--ink-soft)}
+.scen-card dd b{color:var(--navy);font-weight:600}
+.scen-card .basis{margin-top:14px;font-size:12.5px}
+.principles{counter-reset:p;display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+.principle{counter-increment:p;position:relative;padding:20px 0;border-top:1px solid var(--line)}
+.principle:before{content:counter(p,decimal-leading-zero);font-family:var(--read);font-size:12px;color:var(--red);font-weight:600;display:block;margin-bottom:6px}
+.principle h3{margin:0 0 7px;font-size:17px;font-weight:600}
+.principle p{margin:0;font-family:var(--read);font-size:16px;line-height:1.9;color:var(--ink-soft)}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px 26px 22px;margin-bottom:18px}
+.panel h3{margin:0 0 12px;font-size:18px;font-weight:600}
+.panel p,.panel li{font-family:var(--read);font-size:16px;line-height:1.9;color:var(--ink-soft)}
+.panel ul{margin:0;padding-inline-start:20px}
+.panel li{margin-bottom:8px}
+.src-group{margin-bottom:22px}
+.src-group h4{margin:0 0 8px;font-size:13px;letter-spacing:1px;color:var(--teal);font-weight:600}
+.src-group ul{list-style:none;padding:0;margin:0}
+.src-group li{font-family:var(--ui);font-size:13.5px;line-height:1.8;padding:5px 0;border-bottom:1px dotted var(--line)}
+.src-group li:last-child{border-bottom:0}
+.src-group a{word-break:break-word}
+.disclaimer{border:1px solid var(--red);border-inline-start-width:4px;background:rgba(134,18,17,.045);padding:18px 20px;border-radius:var(--radius);margin:26px 0 0}
+.disclaimer strong{display:block;font-size:13px;letter-spacing:1px;color:var(--red);margin-bottom:6px}
+.disclaimer p{margin:0;font-family:var(--read);font-size:15.5px;line-height:1.9;color:var(--ink-soft)}
+footer{background:var(--navy);color:rgba(226,226,224,.7);padding:40px 0 34px;margin-top:40px;font-size:13px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:18px 40px;align-items:flex-start;justify-content:space-between}
+footer .brand{color:var(--bone)}
+footer p{margin:6px 0 0;max-width:52ch;line-height:1.8}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 18px}
+footer nav a{color:rgba(226,226,224,.7);font-size:13px}
+footer nav a:hover{color:#fff}
+.copy{width:100%;border-top:1px solid rgba(226,226,224,.14);padding-top:18px;font-size:12px;color:rgba(226,226,224,.45)}
+.empty{padding:34px 18px;text-align:center;color:var(--ink-faint);font-family:var(--read);font-size:17px;display:none}
+.hidden{display:none!important}
+mark{background:rgba(134,18,17,.16);color:inherit;padding:0 2px;border-radius:1px}
+.to-top{position:fixed;inset-inline-start:18px;bottom:18px;width:40px;height:40px;background:var(--navy);color:var(--bone);border:0;border-radius:50%;cursor:pointer;display:none;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.25);z-index:70}
+.to-top.show{display:flex}
+@media(max-width:860px){
+  .scen,.principles{grid-template-columns:1fr}
+  .topnav{display:none}
+  .topnav.open{display:flex;position:absolute;top:64px;inset-inline:0;background:var(--navy);flex-direction:column;padding:8px 22px 16px;border-bottom:1px solid rgba(226,226,224,.2)}
+  .topnav.open a{padding:11px 0;border-bottom:1px solid rgba(226,226,224,.1)}
+  .tabbar{top:64px}
+  .icon-btn{display:flex}
+  .field{padding:40px 0 6px}
+  .hero{padding:44px 0 34px}
+  .q-text{font-size:15.5px}
+  .a p,.a ul{font-size:16px}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="ميزان — الصفحة الرئيسية">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#E2E2E0" stroke-width="1.4" stroke-linecap="round" aria-hidden="true">
+        <path d="M12 3v18M7 21h10M12 6l-7 3m7-3 7 3"/>
+        <path d="M5 9l-2.5 5h5L5 9zM19 9l-2.5 5h5L19 9z"/>
+      </svg>
+      <span>
+        <span class="brand-name">ميزان</span>
+        <span class="brand-sub">دليل القانون المصري</span>
+      </span>
+    </a>
+    <nav class="topnav" id="topnav" aria-label="أقسام الموقع">
+      <a href="#criminal">جنائي</a>
+      <a href="#civil">مدني</a>
+      <a href="#family">أحوال شخصية</a>
+      <a href="#commercial">تجاري</a>
+      <a href="#labor">عمل</a>
+      <a href="#rent">إيجار وعقاري</a>
+      <a href="#admin">إداري</a>
+      <a href="#situations">مواقف عملية</a>
+      <a href="#career">المحامي الناجح</a>
+      <a href="#about">عن الموقع</a>
+    </nav>
+    <button class="icon-btn" id="menuBtn" aria-label="القائمة" aria-expanded="false">☰</button>
+  </div>
+</header>
+<section class="hero" id="top">
+  <div class="wrap">
+    <p class="eyebrow">مادة تعليمية · القانون المصري · محدَّث حتى ديسمبر ٢٠٢٦</p>
+    <h1>القانون المصري، مشروحاً <span class="hl">سؤالاً بسؤال</span></h1>
+    <p class="lede">مرجع عربي مبسّط للطالب والمحامي وكل من يتعامل مع القانون: القاعدة أولاً، ثم سندها من النص، ثم ما يعنيه ذلك في الواقع. الأرقام والمواد مذكورة حيث تم التحقق منها، ومصدر كل قاعدة موثّق برابط.</p>
+    <div class="search" role="search">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="ابحث في الأسئلة والمواقف… مثال: تفتيش، خلع، إخطار، شيك" aria-label="بحث في الأسئلة">
+      <button class="clear" id="clearBtn" aria-label="مسح البحث">×</button>
+    </div>
+    <p class="search-res" id="searchRes" role="status" aria-live="polite"></p>
+    <div class="hero-meta">
+      <span>سبعة تخصصات قانونية</span>
+      <span>ستة وخمسون سؤالاً مشروحاً</span>
+      <span>ثماني مواقف عملية</span>
+      <span>مصادر موثّقة</span>
+    </div>
+  </div>
+</section>
+<div class="tabbar">
+  <div class="wrap">
+    <a href="#criminal">جنائي</a>
+    <a href="#civil">مدني</a>
+    <a href="#family">أحوال شخصية</a>
+    <a href="#commercial">تجاري</a>
+    <a href="#labor">عمل</a>
+    <a href="#rent">إيجار وعقاري</a>
+    <a href="#admin">إداري</a>
+    <a href="#situations">مواقف عملية</a>
+    <a href="#career">المحامي الناجح</a>
+    <a href="#about">عن الموقع</a>
+  </div>
+</div>
+<main>
+  <div class="wrap">
+    <div id="sections"></div>
+    <p class="empty" id="emptyState">لا يوجد سؤال يطابق هذا البحث. جرّب كلمة أخرى، مثل «تفتيش» أو «نفقة» أو «إخطار».</p>
+  </div>
+</main>
+<script>
+window.MIZAN = window.MIZAN || {};
+MIZAN.fields = MIZAN.fields || [];
+
+MIZAN.fields.push({
+  id: "criminal", num: "٠١", title: "القانون الجنائي",
+  intro: "العلاقة بين الفرد والسلطة العامة: متى يجوز القبض والتفتيش، وما حجية الدليل الذي يُضبط، وكيف يفرّق القانون بين الجرائم وعقوباتها. هذا القسم مبني على قانون العقوبات رقم ٥٨ لسنة ١٩٣٧ وقانون الإجراءات الجنائية رقم ١٥٠ لسنة ١٩٥٠، مع تنبيه إلى القانون الجديد الذي لم يبدأ العمل به بعد.",
+  qs: [
+    {
+      q: "ما الفرق بين الاستيقاف والقبض؟",
+      a: [
+        "الاستيقاف إجراء من إجراءات الاستدلال، ومؤداه أن يُوقف رجل السلطة شخصاً لسؤاله عن شخصيته ووجهته. لا يوجد نص صريح ينظمه في قانون الإجراءات الجنائية، وأساسه المادة ٢٤ التي تُلزم مأموري الضبط القضائي بالبحث عن الجرائم وجمع الاستدلالات اللازمة للتحقيق.",
+        "اشترط قضاء محكمة النقض لصحة الاستيقاف شرطين: أن يضع الشخص نفسه، بسلوكه الظاهر، في موضع الريب والشبهة، وأن ينبئ هذا الوضع عن ضرورة تستلزم تدخل رجل السلطة للتحقق من حقيقته. والاستيقاف لا يجوز أن يتضمن تعرضاً مادياً للشخص يمس حريته الشخصية أو يعتدي عليه، فإن تجاوز ذلك صار قبضاً.",
+        "أما القبض فهو سلب للحرية، ولا يكون إلا في الأحوال التي يرسمها القانون أو بأمر قضائي مسبب. والفرق بينهما ليس شكلياً: الاستيقاف يبيح التحقق من الهوية، والقبض يفتح الباب لإجراءات لاحقة كالتفتيش والعرض على النيابة، ولكل منها شروطه."
+      ],
+      refs: [
+        { t: "قانون الإجراءات الجنائية ١٥٠/١٩٥٠ — المادة ٢٤", u: "https://fahmqanon.com/laws/150-1950/24" },
+        { t: "الدستور المصري ٢٠١٤ — المادة ٥٤ (الحرية الشخصية)", u: "https://saadfathy.com/%d8%a7%d9%84%d9%82%d8%a8%d8%b6-%d8%a8%d8%af%d9%88%d9%86-%d8%a5%d8%b0%d9%86-%d9%86%d9%8a%d8%a7%d8%a8%d8%a9-%d9%85%d8%aa%d9%89-%d9%8a%d8%ac%d9%88%d8%b2-%d9%88%d9%85%d8%aa%d9%89-%d9%8a%d9%83%d9%88%d9%86/" }
+      ],
+      note: "عملياً: وثّق لحظة الاستيقاف — الزمان والمكان وسبب التوقف — لأن ما يليها من تفتيش أو ضبط يُبنى على مشروعية هذه اللحظة."
+    },
+    {
+      q: "متى يجوز القبض عليّ دون أمر من النيابة العامة؟",
+      a: [
+        "الأصل أن القبض لا يقع إلا بأمر من السلطة المختصة، والاستثناء الأهم هو حالة التلبس. تنص المادة ٣٤ من قانون الإجراءات الجنائية على أن لمأمور الضبط القضائي، في أحوال التلبس بالجنايات أو بالجنح المعاقب عليها بالحبس لمدة تزيد على ثلاثة أشهر، أن يأمر بالقبض على المتهم الحاضر الذي توجد دلائل كافية على اتهامه.",
+        "فلابد إذن من ثلاثة عناصر مجتمعة: جريمة من النوع المحدد (جناية أو جنحة عقوبتها الحبس أكثر من ثلاثة أشهر)، وحالة تلبس قائمة، ودلائل كافية على اتهام الشخص الحاضر. إذا غاب أحدها كان القبض بلا سند.",
+        "وإذا لم يكن المتهم حاضراً، فالقانون يسمح في هذه الأحوال بإصدار أمر بضبطه وإحضاره ويُثبت ذلك في المحضر. وفي غير حالات التلبس تتحرك الإجراءات التحفظية بأمر من النيابة العامة."
+      ],
+      refs: [
+        { t: "قانون الإجراءات الجنائية ١٥٠/١٩٥٠ — المادة ٣٤", u: "https://fahmqanon.com/laws/150-1950/34" },
+        { t: "الدستور المصري ٢٠١٤ — المادة ٥٤", u: "https://saadfathy.com/%d8%a7%d9%84%d9%82%d8%a8%d8%b6-%d8%a8%d8%af%d9%88%d9%86-%d8%a5%d8%b0%d9%86-%d9%86%d9%8a%d8%a7%d8%a8%d8%a9-%d9%85%d8%aa%d9%89-%d9%8a%d8%ac%d9%88%d8%b2-%d9%88%d9%85%d8%aa%d9%89-%d9%8a%d9%83%d9%88%d9%86/" }
+      ],
+      note: "الدفاع يبدأ من هنا: هل كانت الجريمة من النوع الذي يجيز القبض؟ وهل كانت حالة تلبس حقيقية وقت القبض، لا حالة أُنشئت بعده؟"
+    },
+    {
+      q: "ما معنى «التلبس» في القانون؟",
+      a: [
+        "المادة ٣٠ من قانون الإجراءات الجنائية تعرّف التلبس تعريفاً واسعاً. الجريمة متلبس بها حال ارتكابها أو عقب ارتكابها ببرهة يسيرة. وتُعد متلبساً بها أيضاً إذا تبع المجني عليه مرتكبها، أو تبعته العامة مع الصياح إثر وقوعها، أو إذا وُجد مرتكبها بعد وقوعها بوقت قريب حاملاً آلات أو أسلحة أو أمتعة أو أوراقاً أو أشياء أخرى يُستدل منها على أنه فاعل أو شريك، أو إذا وُجدت به في هذا الوقت آثار أو علامات تفيد ذلك.",
+        "التعريف يقوم على قرينة ظاهرة تقوم في لحظة الضبط، لا على مجرد شبهة أو تحريات. ولهذا فإن مرور وقت طويل، أو مجيء معلومات من مصدر آخر، لا يصنع تلبساً."
+      ],
+      refs: [{ t: "قانون الإجراءات الجنائية ١٥٠/١٩٥٠ — المادة ٣٠", u: "https://fahmqanon.com/laws/150-1950/30" }],
+      note: "أكثر ما يُطعن به في القضايا الجنائية هو «تلبس» صُنع بعد القبض. راجع توقيت المحضر وشهادة الشهود والمسافة الزمنية بين الواقعة والضبط."
+    },
+    {
+      q: "هل يجوز تفتيشي في الشارع؟",
+      a: [
+        "تنص المادة ٤٦ على أنه في الأحوال التي يجوز فيها القبض قانوناً على المتهم يجوز لمأمور الضبط القضائي أن يفتشه، وإذا كان المتهم أنثى وجب أن يكون التفتيش بمعرفة أنثى يندبها مأمور الضبط القضائي. فالتفتيش الشخصي مرتبط بمشروعية القبض: حيث لا يجوز القبض لا يجوز التفتيش.",
+        "وقد استقر قضاء النقض على أن التفتيش الذي لا يستند إلى إذن من النيابة ولا إلى حالة تلبس صحيحة يكون باطلاً، وأن بطلانه يمتد إلى الدليل المستمد منه. والاستيقاف وحده — بوصفه تحققاً من الهوية — لا يبيح تفتيشاً، إلا أن يكشف الاستيقاف عن حالة تلبس أو يُسفر عن جسم الجريمة.",
+        "وهناك صور يجيزها القانون بلا إذن، كضبط الأشياء الظاهرة أو المتناولة عند القبض صحيحاً، أو تفتيش المتهم عند القبض عليه في الحدود التي يقررها القانون."
+      ],
+      refs: [{ t: "قانون الإجراءات الجنائية ١٥٠/١٩٥٠ — المادة ٤٦", u: "https://fahmqanon.com/laws/150-1950/46" }],
+      note: "اطلب دائماً محضر الضبط وسببه، واسأل: ما الإجراء السابق الذي جعل التفتيش مشروعاً؟ إن لم يكن هناك قبض صحيح أو إذن، فالبطلان هو أول دفوعك."
+    },
+    {
+      q: "متى يجوز دخول مسكني وتفتيشه؟",
+      a: [
+        "الدستور يقرر أن للمنازل حرمة، وأنه لا يجوز دخولها ولا تفتيشها ولا مراقبتها أو التنصت عليها إلا بأمر قضائي مسبب يحدد المكان والتوقيت والغرض، وذلك في الأحوال المبينة في القانون وبالكيفية التي ينص عليها، ويجب تنبيه من في المنزل عند دخوله أو تفتيشه وإطلاعهم على الأمر (المادة ٥٨).",
+        "وعلى مستوى القانون العادي، المادة ٤٥ تمنع رجال السلطة من الدخول في أي محل مسكون إلا في الأحوال المبينة في القانون، أو في حالة طلب المساعدة من الداخل، أو في حالة الحريق أو الغرق أو ما شابه ذلك. والمادة ٤٧ تبيح لمأمور الضبط في حالة التلبس بجناية أو جنحة أن يفتش منزل المتهم ويضبط فيه ما يفيد في كشف الحقيقة إذا اتضح له من إمارات قوية أن هذه الأشياء موجودة فيه. والمادة ٤٩ تجيز تفتيش من يوجد في المنزل إذا قامت قرائن قوية على أنه يخفي شيئاً يفيد في كشف الحقيقة.",
+        "وفي غير حالات التلبس والضرورة، يكون التفتيش بإذن من النيابة العامة، ويجب أن يكون الإذن مسبباً ومحدداً."
+      ],
+      refs: [
+        { t: "الدستور المصري ٢٠١٤ — المادة ٥٨ (حرمة المساكن)", u: "https://masaar.net/ar/egypt_laws/%D8%A7%D9%84%D9%85%D8%A7%D8%AF%D8%A9-58-%D9%85%D9%86-%D8%A7%D9%84%D8%AF%D8%B3%D8%AA%D9%88%D8%B1-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D8%A7%D9%84%D8%B5%D8%A7%D8%AF%D8%B1-%D8%B9%D8%A7%D9%85-2014/" },
+        { t: "قانون الإجراءات الجنائية — المواد ٤٥، ٤٧، ٤٩", u: "https://fahmqanon.com/laws/150-1950/49" }
+      ],
+      note: "إن كان هناك إذن، فاقرأه: هل يحدد المكان والغرض؟ هل صدر ممن يملكه؟ هل نُفذ في نطاقه؟ الإذن العام أو المفتوح لا يصلح سنداً."
+    },
+    {
+      q: "ما حقوقي بعد القبض عليّ؟",
+      a: [
+        "الدستور في المادة ٥٤ يرسم ضمانات أساسية: لا قبض ولا تفتيش ولا حبس إلا في حالة تلبس أو بأمر قضائي مسبب يستلزمه التحقيق، ومن تُقيد حريته يجب إبلاغه كتابة بأسباب ذلك، ويحق له الاتصال بذويه ومحاميه، ويجب عرضه على السلطة القضائية خلال أربع وعشرين ساعة، ولا يجوز احتجازه إلا في الأماكن المخصصة لذلك.",
+        "ويُضاف إلى ذلك مبدأ قرينة البراءة: المتهم برئ حتى تثبت إدانته في محاكمة قانونية عادلة تكفل له ضمانات الدفاع عن نفسه (المادة ٩٦)، ومنها الاستعانة بمحامٍ وحضوره معه في التحقيق.",
+        "ولهذا فإن حجز شخص في مركز شرطة بعد انقضاء المدة دون عرضه على النيابة، أو منعه من الاتصال بمحاميه، مخالفة تستحق الدفع بها — ويجب أن تُدوَّن في المحضر."
+      ],
+      refs: [
+        { t: "الدستور المصري — المادتان ٥٤ و٩٦", u: "https://lexora.vip/constitution/%D8%A7%D9%84%D9%85%D8%A7%D8%AF%D8%A9-96/" }
+      ],
+      note: "المحامي يسأل أولاً: ما توقيت القبض وتوقيت العرض على النيابة؟ ساعة واحدة في المحضر قد تغيّر تكييف الواقعة كلها."
+    },
+    {
+      q: "متى يكون الدليل باطلاً، وما أثر ذلك؟",
+      a: [
+        "قانون الإجراءات الجنائية لا يجمع أحكام البطلان في نص واحد، بل تُستخلص من طبيعة الإجراءات وضماناتها. القاعدة العملية التي طبقتها محكمة النقض: الإجراء الذي يقع مخالفاً للقانون في جوهره — كتفتيش بلا إذن ولا تلبس، أو ضبط بلا سند — يكون باطلاً، ويمتد البطلان إلى الدليل الذي نتج عنه مباشرة، لأنه ثمرة الإجراء الباطل.",
+        "والبطلان ليس تلقائياً في كل مخالفة شكلية: المحكمة توازن بين جسامة المخالفة وبين أثرها على حق الدفاع. ولهذا يُطلب من الدفاع أن يحدد الإجراء الباطل بدقة، وأن يبين الدليل الذي نتج عنه، وأن يقدم الدفع في الوقت المناسب قبل فوات الفرصة."
+      ],
+      refs: [{ t: "قانون الإجراءات الجنائية ١٥٠/١٩٥٠ (نصوص الإجراءات والضمانات)", u: "https://ghazylaw.com/criminal-procedure-law/" }],
+      note: "الدفع بالبطلان يُصاغ في مذكرة مكتوبة: الإجراء — النص المخالف — الدليل المتأثر — الطلب (عدم الاعتداد بالدليل)."
+    },
+    {
+      q: "ما الفرق بين الجناية والجنحة والمخالفة؟",
+      a: [
+        "قانون العقوبات يقسّم الجرائم بحسب العقوبة المقررة لها إلى جنايات وجنح ومخالفات، والتقسيم ليس نظرياً: هو الذي يحدد المحكمة المختصة، وإجراءات التحقيق، وإمكان الحبس الاحتياطي، وحق الطعن.",
+        "الجنايات هي الجرائم المعاقب عليها بعقوبات جسيمة كالإعدام والسجن المؤبد والسجن المشدد. والجنح تُعاقب عليها بالحبس أو الغرامة في الحدود التي يرسمها القانون. والمخالفات هي أدنى الدرجات، وعقوبتها غرامة بسيطة أو حبس قصير، ويتسع فيها الصلح والتسوية.",
+        "أثر عملي مباشر: في الجنح والجنايات تنظر المحكمة في الدعوى الجنائية على أساس التكييف الذي تختاره النيابة، وفي المخالفات تكون الإجراءات أبسط، وكثير منها ينقضي بالصلح أو الغرامة."
+      ],
+      refs: [{ t: "قانون العقوبات ٥٨/١٩٣٧ (الكتاب الأول: أحكام عامة)", u: "https://alhasswalawfirm.com/law-library/law-58-1937" }],
+      note: "التكييف يحدد الاختصاص؛ ولذلك يبدأ أي دفاع ناجح بمراجعة التكييف لا بالجدل في الوقائع."
+    },
+    {
+      q: "ما الفرق بين القتل العمد مع سبق الإصرار أو الترصد والقتل العمد بغيرهما؟",
+      a: [
+        "إذا وقع القتل عمداً مع سبق الإصرار على ذلك أو الترصد، فالعقوبة هي الإعدام. والإصرار — بحسب المادة ٢٣١ — هو القصد المصمم عليه قبل الفعل لارتكاب جناية أو جنحة يكون الغرض منه إيذاء شخص معين أو أي شخص غير معين يجده أو يصادفه، سواء كان القصد معلقاً على حدوث أمر أو موقوفاً على شرط. والترصد — بحسب المادة ٢٣٢ — هو تربص الإنسان لشخص في جهة أو جهات كثيرة مدة من الزمن، طويلة كانت أو قصيرة، ليتوصل إلى قتل ذلك الشخص أو إيذائه بالضرب ونحوه.",
+        "أما المادة ٢٣٤ فتعالج القتل العمد من غير سبق إصرار ولا ترصد، وعقوبتها السجن المؤبد أو المشدد، مع تشديد إلى الإعدام في حالات كأن تتقدم الجناية جناية أخرى أو تقترن بها أو تتلوها.",
+        "الخلاف بين التكييفين ليس لفظياً: هو خلاف في العقوبة وفي مدى إمكان الدفاع عن المتهم، ولذلك تُناقش عناصر الإصرار والترصد بدقة في أوراق القضية."
+      ],
+      refs: [
+        { t: "قانون العقوبات — المادة ٢٣٤", u: "https://fahmqanon.com/laws/58-1937/234" },
+        { t: "شرح المواد ٢٣٠–٢٣٢ (نقابة المحامين)", u: "https://egyls.com/%d8%aa%d8%b9%d8%b1%d9%81-%d8%b9%d9%84%d9%89-%d9%85%d8%b9%d9%86%d9%89-%d8%a7%d9%84%d8%a5%d8%b5%d8%b1%d8%a7%d8%b1-%d9%88%d8%a7%d9%84%d8%aa%d8%b1%d8%b5%d8%af-%d9%81%d9%89-%d8%ac%d8%b1%d9%8a%d9%85%d8%a9/" }
+      ],
+      note: "المطلوب في المرافعة: تفكيك عنصر الإصرار زمنياً — متى نشأ القصد؟ هل كان مصمماً قبل الفعل أم وليد لحظة؟"
+    },
+    {
+      q: "ما الفرق بين السرقة والنصب وخيانة الأمانة؟",
+      a: [
+        "السرقة — المادة ٣١١ — هي اختلاس منقول مملوك للغير. النصب — المادة ٣٣٦ — هو التوصل إلى الاستيلاء على نقود أو عروض أو سندات أو أي متاع منقول بالاحتيال، كاستعمال طرق احتيالية توهم بوجود مشروع كاذب أو واقعة مزورة أو ربح وهمي. وخيانة الأمانة — المادة ٣٤١ — تقع على من اختلس أو استعمل أو بدد مبالغ أو أمتعة أو بضائع سُلّمت إليه على وجه الوديعة أو الإجارة أو العارية أو الرهن أو بصفته وكيلاً، إضراراً بمالكيها.",
+        "الحد الفاصل: في السرقة يُسلَب المال من حيازة المجني عليه بغير رضاه. في النصب يسلّم المجني عليه المال باختياره، لكن بسبب تدليس أوقعَه في غلط. في خيانة الأمانة يكون التسليم سليماً وبحسن نية، ثم يأتي الاختلاس أو التبديد من الأمين.",
+        "وهذا الفرق يحدد العقوبة وسبيل الإثبات: فالنصب يحتاج إثبات الطرق الاحتيالية، وخيانة الأمانة تحتاج إثبات التسليم وسببه، والسرقة تحتاج إثبات الاختلاس."
+      ],
+      refs: [
+        { t: "قانون العقوبات — المادة ٣٣٦ (النصب)", u: "https://fahmqanon.com/laws/58-1937/336" },
+        { t: "قانون العقوبات — المادة ٣٤١ (خيانة الأمانة)", u: "https://fahmqanon.com/laws/58-1937/341" }
+      ],
+      note: "كثير من الشكاوى يُقيدها الناس «نصباً» وهي مديونية مدنية. التكييف الخاطئ يضيّع الوقت؛ ابدأ من طبيعة التسليم."
+    }
+  ]
+});
+MIZAN.fields.push({
+  id: "civil", num: "٠٢", title: "القانون المدني",
+  intro: "الأساس الذي تُبنى عليه كل المعاملات: العقد وآثاره، المسؤولية عن الضرر، التقادم، وضمانات البيع. المرجع الأساسي هو القانون المدني رقم ١٣١ لسنة ١٩٤٨.",
+  qs: [
+    {
+      q: "هل يُلزمني العقد حتى لو تغيّرت الظروف؟",
+      a: [
+        "القاعدة الأصلية في المادة ١٤٧ أن العقد شريعة المتعاقدين، فلا يجوز نقضه ولا تعديله إلا باتفاق الطرفين أو للأسباب التي يقررها القانون. هذه قاعدة الاستقرار: من وقّع يلتزم.",
+        "لكن الفقرة الثانية من المادة نفسها تفتح باباً ضيقاً: إذا طرأت حوادث استثنائية عامة لم يكن في الوسع توقعها، وترتب على حدوثها أن تنفيذ الالتزام صار مرهقاً للمدين بحيث يهدده بخسارة فادحة — دون أن يصبح مستحيلاً — جاز للقاضي، تبعاً للظروف وبعد الموازنة بين مصلحة الطرفين، أن يرد الالتزام المرهق إلى الحد المعقول. وكل اتفاق على خلاف ذلك باطل.",
+        "الشروط إذن ثلاثة: حادثة استثنائية عامة، غير متوقعة، تُرهق المدين إرهاقاً فادحاً. وليست زيادة الأسعار العادية ولا تقلب السوق المعتاد من ذلك في شيء."
+      ],
+      refs: [{ t: "القانون المدني ١٣١/١٩٤٨ — المادة ١٤٧", u: "https://mohamedhamadlaw.com/legislation/civil-code/article-147" }],
+      note: "نظرية الظروف الطارئة تُدفع بدعوى أو دفعاً في الدعوى، ويُطلب فيها تعديل الالتزام لا إلغاؤه. تحتاج مستندات تثبت حجم الإرهاق."
+    },
+    {
+      q: "ما أركان المسؤولية عن الفعل الضار؟",
+      a: [
+        "المادة ١٦٣ تقول ببساطة: كل خطأ سبب ضرراً للغير يلزم من ارتكبه بالتعويض. ومن هذا النص استُخلصت ثلاثة أركان: خطأ، وضرر، وعلاقة سببية بينهما.",
+        "الخطأ يشمل الإهمال والتقصير والفعل العمدي على حد سواء، ولا يشترط أن يكون جريمة؛ يكفي أن يكون سلوكاً يخرج عن مقتضى العناية الواجبة. والضرر يجب أن يكون محققاً ومباشراً، ويشمل الضرر المادي والأدبي. أما العلاقة السببية فتعني أن الضرر وقع نتيجة الخطأ لا بسبب آخر.",
+        "وإذا انتفى أحد الأركان انتفت المسؤولية: لا تعويض عن ضرر بلا خطأ، ولا عن خطأ لم يُحدث ضرراً، ولا عن ضرر لم يثبت أنه نتج عن الخطأ."
+      ],
+      refs: [{ t: "القانون المدني — المادة ١٦٣", u: "https://fahmqanon.com/laws/131-1948/163" }],
+      note: "في قضايا الحوادث: المستندات الطبية وتقرير الخبرة هما ما يثبت الضرر والسببية، لا مجرد أقوال الشهود."
+    },
+    {
+      q: "كيف يُقدَّر التعويض؟",
+      a: [
+        "التعويض يقوم على جبر الضرر لا على إثراء المضرور. ويُقدَّر بمقدار ما لحق المضرور من خسارة حقيقية وما فاته من كسب، بشرط أن يكون الفائت نتيجة مباشرة للخطأ.",
+        "ويشمل الضرر الأدبي — كالألم والمساس بالسمعة — إذا كان قابلاً للتعويض في الواقعة المعروضة. والقاضي يقدّر التعويض بسلطة واسعة، ويستعين في كثير من الأحيان بالخبرة الفنية.",
+        "ومن المهم التفريق بين التعويض والغرامة: الغرامة عقوبة جنائية تذهب إلى الدولة، والتعويض حق مدني للمضرور، ولهذا لا يغني أحدهما عن الآخر."
+      ],
+      refs: [{ t: "القانون المدني ١٣١/١٩٤٨ (أحكام المسؤولية والتعويض)", u: "https://mohamedhamadlaw.com/legislation/civil-code/article-147" }],
+      note: "اطلب في صحيفة الدعوى تقديراً محدداً مع سبب واضح لكل بند: خسارة مادية، كسب فائت، ضرر أدبي — لا مبلغاً واحداً بلا تفصيل."
+    },
+    {
+      q: "هل يسقط حقي بالتقادم؟",
+      a: [
+        "نعم، الأصل في المادة ٣٧٤ أن الالتزام يتقادم بانقضاء خمس عشرة سنة، فيما عدا الحالات التي ورد فيها نص خاص بمدّة أقصر، وفيما عدا الاستثناءات التي نصت عليها المادة.",
+        "التقادم لا يُطبَّق تلقائياً: هو دفع يثيره المدين، ولا يجوز للمحكمة أن تقضي به من تلقاء نفسها. وينقطع التقادم بإجراء قضائي أو بإقرار الدين، ويوقف في حالات كالمانع الشرعي أو عدم وجود من يمثل المدين.",
+        "ومن هنا فإن سؤال «هل سقط حقي؟» لا يُجاب بعدد السنوات وحده، بل بتاريخ الاستحقاق، وبالمدة الخاصة الواجبة التطبيق على نوع الالتزام، وبما إذا كان هناك ما قطع أو أوقف التقادم."
+      ],
+      refs: [{ t: "القانون المدني — المادة ٣٧٤", u: "https://fahmqanon.com/laws/131-1948/374" }],
+      note: "احتفظ بإثبات الإقرار بالدين (رسالة، واتساب، سداد جزئي) — كل ذلك قد يقطع التقادم ويعيد المدة من جديد."
+    },
+    {
+      q: "ما عيوب الرضا التي تُبطل العقد؟",
+      a: [
+        "الرضا ركن في العقد، ويُعاب إذا صدر عن غلط أو تدليس أو إكراه أو غبن. الغلط يجب أن يكون جوهرياً — أي لو علم به المتعاقد لما أبرم العقد — أو أن يكون غلطاً في شخص المتعاقد حين تكون شخصيته محل اعتبار.",
+        "التدليس هو استعمال طرق احتيالية لإيقاع الطرف الآخر في غلط، ولا يكفي فيه الكذب البسيط إذا كان الطرف الآخر يستطيع التحقق بنفسه دون مشقة. والإكراه يجب أن يكون جسيماً بحيث يدفع إلى التعاقد بغير رضاه.",
+        "أما الغبن فلا يُبطل العقد في الأصل إلا في حالات محددة نص عليها القانون، كغبن المسترسل في بعض العقود. والعبء في الإثبات يقع على من يدّعي العيب."
+      ],
+      refs: [{ t: "القانون المدني ١٣١/١٩٤٨ (نظريتا الرضا والعيوب)", u: "https://alhasswalawfirm.com/law-library/law-58-1937" }],
+      note: "دعوى الإبطال لها مدة قصيرة نسبياً بعد زوال الإكراه أو اكتشاف التدليس — لا تنتظر."
+    },
+    {
+      q: "ما ضمان العيوب الخفية في البيع؟",
+      a: [
+        "البائع يضمن للمشتري ما يظهر في المبيع من عيوب خفية تُنقص من قيمته أو من الانتفاع به، بشرط ألا يكون المشتري قد قبل العيب أو كان يعلمه وقت البيع، وألا يكون العيب مما يظهر بمجرد الفحص المعتاد.",
+        "وإذا تحقق الضمان كان للمشتري أن يطلب رد المبيع مع استرداد الثمن، أو أن يحتفظ بالمبيع مع مطالبة ببعض الثمن. ويسقط الضمان إذا لم يرفع المشتري دعواه خلال المدة المقررة قانوناً، وهي مدة قصيرة تبدأ من تاريخ التسليم أو من تاريخ اكتشاف العيب في بعض الفروض.",
+        "وقد يكون الضمان أقوى إذا كان البائع يعلم العيب أو اشترط المشتري صراحةً صفة معينة في المبيع."
+      ],
+      refs: [{ t: "القانون المدني ١٣١/١٩٤٨ (أحكام البيع والضمان)", u: "https://mohamedhamadlaw.com/legislation/civil-code/article-147" }],
+      note: "في السيارات والعقارات: تقرير فني مؤرخ هو مفتاح الدعوى، مع إخطار البائع كتابةً بمجرد ظهور العيب."
+    },
+    {
+      q: "ما الإثراء بلا سبب؟",
+      a: [
+        "من أثري على حساب غيره بلا سبب مشروع، وبلا قصد التبرع، يلزمه بقدر ما أثرى به تعويضاً للمتضرر. هي نظرية تقوم على العدالة لا على العقد ولا على الخطأ: لا يوجد اتفاق، ولا يوجد تعدٍّ، ومع ذلك انتقل مال من شخص إلى آخر بغير حق.",
+        "شروطها: إثراء شخص، وافتقار آخر، وعلاقة بينهما، وانتفاء السبب المشروع. ولا يُقبل منها ما كان له سبب قانوني — كالوفاء بالتزام — ولا ما يُقابل ضرراً يجري عليه أحكام المسؤولية التقصيرية.",
+        "وتُستعمل كثيراً في صور الدفع بالغلط، أو تحسين مال الغير، أو الانتفاع بأعمال شخص آخر دون اتفاق."
+      ],
+      refs: [{ t: "القانون المدني ١٣١/١٩٤٨ (الكسب بلا سبب)", u: "https://mohamedhamadlaw.com/legislation/civil-code/article-147" }],
+      note: "إذا كان هناك عقد بين الطرفين فالأصل الرجوع إليه أولاً؛ دعوى الإثراء بلا سبب هي الملاذ الأخير لا الأول."
+    },
+    {
+      q: "هل يسأل صاحب العمل عن فعل العامل؟",
+      a: [
+        "نعم. المتبوع مسؤول عن الضرر الذي يحدثه التابع بخطئه أثناء أداء وظيفته أو بسببها، دون أن يُشترط إثبات خطأ المتبوع نفسه. الأساس هو المخاطرة التي يخلقها تسيير العمل لحساب الغير.",
+        "وللمتبوع حق الرجوع على التابع بما دفعه، وفق قواعد المسؤولية. ويُشترط أن يكون الفعل الضار قد وقع بمناسبة الوظيفة، لا في مناسبة بعيدة عنها تماماً.",
+        "ولهذا فإن الشركات والمؤسسات مطالبة بالتأمين وتنظيم إجراءات العمل، لأن المسؤولية المدنية عن أفعال العاملين قائمة بذاتها."
+      ],
+      refs: [{ t: "القانون المدني ١٣١/١٩٤٨ (مسؤولية المتبوع عن أعمال التابعين)", u: "https://fahmqanon.com/laws/131-1948/163" }],
+      note: "في حوادث سيارات العمل أو أخطاء الموظفين: ادعُ المتبوع والتابع معاً لضمان التنفيذ."
+    }
+  ]
+});
+MIZAN.fields.push({
+  id: "family", num: "٠٣", title: "الأحوال الشخصية",
+  intro: "الزواج والطلاق والنفقة والحضانة والميراث، وأحكامها موزعة على القانونين ٢٥ لسنة ١٩٢٠ و٢٥ لسنة ١٩٢٩ وقانون إجراءات التقاضي رقم ١ لسنة ٢٠٠٠. ولاحظ أن مشروع قانون الأسرة الجديد (٢٠٢٦) لم يصدر بعد، فالنصوص السارية هي المذكورة هنا.",
+  qs: [
+    {
+      q: "ما الخلع، وما شروطه؟",
+      a: [
+        "الخلع اتفاق بين الزوجين على إنهاء الزواج مقابل أن تفتدي الزوجة نفسها. المادة ٢٠ من قانون ١ لسنة ٢٠٠٠ تنظّمه: للزوجين أن يتراضيا عليه، فإن لم يتراضيا وأقامت الزوجة دعواها بطلبه وافتدت نفسها وخالعت زوجها بالتنازل عن جميع حقوقها المالية الشرعية وردت عليه الصداق الذي أعطاه لها، حكمت المحكمة بتطليقها عليه.",
+        "والخلع لا يُحكم به قبل محاولة الصلح: تندب المحكمة حكمين لموالاة مساعي الصلح خلال مدة لا تتجاوز ثلاثة أشهر. والمحكمة لا تبحث في أسباب الخلاف ولا في إثبات الضرر؛ إرادة الزوجة كافية.",
+        "وأثره أن الطلاق يقع بائناً، فلا رجعة فيه، وتُبرأ ذمة الزوجة من الحقوق المالية المترتبة على الزواج مقابل افتدائها لنفسها."
+      ],
+      refs: [
+        { t: "قانون ١/٢٠٠٠ — المادة ٢٠", u: "https://fahmqanon.com/laws/1-2000/20" },
+        { t: "قانون ١/٢٠٠٠ (النص الكامل)", u: "https://alhasswalawfirm.com/law-library/law-1-2000" }
+      ],
+      note: "عملياً: تُجهَّز صحيفة الدعوى بمستندات الزواج والأولاد، وتُحدد فيها الحقوق المتنازل عنها بدقة، لأن التنازل المجمل قد يُفسَّر على أوسع نطاق."
+    },
+    {
+      q: "كيف تطلب الزوجة الطلاق للضرر؟",
+      a: [
+        "المادة ٦ من القانون ٢٥ لسنة ١٩٢٩ تجيز للزوجة إذا ادعت إضرار الزوج بها بما لا يُستطاع معه دوام العشرة بين أمثالها أن تطلب من القاضي التفريق، فيطلقها طلقة بائنة إذا ثبت الضرر وعجز عن الإصلاح بينهما.",
+        "وإذا رفض الطلب ثم تكررت الشكوى ولم يثبت الضرر، بعث القاضي حكمين وقضى على الوجه المبين بالمواد من السابعة إلى الحادية عشرة من القانون نفسه.",
+        "الضرر هنا لا يقتصر على الإيذاء البدني؛ يشمل الإيذاء النفسي والهجر والسبّ والامتناع عن المعاشرة بالمعروف، لكنه يحتاج إلى إثبات: شهود، محاضر، تقارير طبية، رسائل."
+      ],
+      refs: [{ t: "قانون ٢٥/١٩٢٩ — المادة ٦", u: "https://fahmqanon.com/laws/25-1929/6" }],
+      note: "لا تُبنى الدعوى على «الخلافات» عموماً، بل على وقائع محددة مؤرخة ومثبتة؛ هذا ما يفرق بين دعوى تُقبل وأخرى تُرفض."
+    },
+    {
+      q: "وإذا امتنع الزوج عن الإنفاق؟",
+      a: [
+        "المادة ٦ من القانون ٢٥ لسنة ١٩٢٠ تعالج تطليق القاضي لعدم الإنفاق، وتقرر أن هذا التطليق يقع رجعياً، وللزوج أن يراجع زوجته إذا ثبت إيساره واستعد للإنفاق أثناء العدة، فإن لم يثبت إيساره ولم يستعد للإنفاق لم تصح الرجعة.",
+        "وفي الممارسة، تُرفع دعوى النفقة أولاً ثم دعوى التطليق لعدم الإنفاق. وإذا كان الزوج معسراً أو غائباً فالحلول تختلف، لأن القدرة على الإنفاق عنصر جوهري.",
+        "ومن المهم أن الطلاق الرجعي لا ينهي الزواج نهائياً، بل يفتح باب المراجعة خلال العدة بشروطه."
+      ],
+      refs: [{ t: "قانون ٢٥/١٩٢٠ — المادة ٦", u: "https://fahmqanon.com/laws/25-1920/6" }],
+      note: "اجمع مستندات الدخل قبل رفع الدعوى: مفردات مرتب، سجلات تجارية، إقرارات ضريبية — التقدير يقوم على هذه."
+    },
+    {
+      q: "من تجب لها النفقة، وكيف تُقدَّر؟",
+      a: [
+        "النفقة تشمل الطعام والكسوة والمسكن والعلاج، وتجب للزوجة على زوجها بموجب عقد الزواج الصحيح، وتجب للأولاد على أبيهم حتى يبلغوا سن الاستقلال، وتجب للوالدين عند العجز.",
+        "التقدير يقوم على حال المنفق يسراً وعسراً، وحال المنفق عليها، والعرف. ولا تُقدَّر بمعزل عن الواقع المعيشي: المسكن والتعليم والعلاج عناصر تدخل في الحساب.",
+        "وإذا امتنع المحكوم عليه عن السداد فالتنفيذ يمر عبر إدارة تنفيذ الأحكام، مع إمكانية الحبس في حالات الامتناع عن تنفيذ حكم النفقة، لأن النفقة دين ذو طبيعة خاصة."
+      ],
+      refs: [{ t: "قانون ٢٥/١٩٢٠ (أحكام النفقة)", u: "https://fahmqanon.com/laws/25-1920/6" }],
+      note: "دعوى النفقة يمكن أن تُقام عن مدة سابقة على رفعها في الحدود التي يقررها القانون — لا تتأخر."
+    },
+    {
+      q: "إلى متى تستمر الحضانة؟",
+      a: [
+        "المادة ٢٠ من القانون ٢٥ لسنة ١٩٢٩ — المعدلة بالقانون ٤ لسنة ٢٠٠٥ — تقرر أن حق حضانة النساء ينتهي ببلوغ الصغير أو الصغيرة سن الخامسة عشرة، ويُخيَّر الصغير أو الصغيرة بعد بلوغ هذه السن في البقاء في يد الحاضنة دون أجر حضانة، وذلك حتى يبلغ الصغير سن الرشد وحتى تتزوج الصغيرة.",
+        "وقد قضت المحكمة الدستورية العليا بعدم دستورية نص الفقرة الثانية من المادة ٢٠ فيما تضمنه من قصر حق الأجداد في رؤية أحفادهم على حالة عدم وجود الأبوين (القضية رقم ٣٧ لسنة ٣٣ قضائية دستورية، جلسة ١٢ مايو ٢٠١٣).",
+        "والحضانة ليست ملكاً مطلقاً: تُقدَّر بمصلحة المحضون، وقد تُنقل عند الإخلال أو عند تغيّر الظروف."
+      ],
+      refs: [
+        { t: "قانون ٢٥/١٩٢٩ — المادة ٢٠", u: "https://fahmqanon.com/laws/25-1929/20" },
+        { t: "النص الكامل للقانون ٢٥/١٩٢٩", u: "https://lawhub.info/eg/?p=11576" }
+      ],
+      note: "ملف الحضانة يُبنى على «مصلحة الصغير»: السكن، المدرسة، الاستقرار، القدرة على الرعاية — لا على العداء بين الأبوين."
+    },
+    {
+      q: "كيف تُنظَّم الرؤية، وهل تُنفَّذ جبراً؟",
+      a: [
+        "لكل من الأبوين الحق في رؤية الصغير، وللأجداد مثل ذلك عند عدم وجود الأبوين. وإذا تعذر تنظيم الرؤية اتفاقاً نظمها القاضي على أن تتم في مكان لا يضر بالصغير نفسياً.",
+        "والقاعدة المهمة: حكم الرؤية لا يُنفَّذ قهراً. لكن إذا امتنع من بيده الصغير عن تنفيذ الحكم بغير عذر أنذره القاضي، فإن تكرر منه ذلك جاز للقاضي بحكم واجب النفاذ نقل الحضانة مؤقتاً إلى من يلي الحاضن.",
+        "فالجزاء ليس إجباراً بدنياً على التسليم، بل أثر قانوني على من يخالف الحكم: الإنذار ثم نقل الحضانة."
+      ],
+      refs: [{ t: "قانون ٢٥/١٩٢٩ — المادة ٢٠", u: "https://fahmqanon.com/laws/25-1929/20" }],
+      note: "سجّل كل موعد رؤية لم يُنفَّذ بمحضر إداري أو رسالة موثقة؛ هذا سجلّك عند طلب نقل الحضانة."
+    },
+    {
+      q: "ما حكم المهر والشبكة عند فسخ الخطبة؟",
+      a: [
+        "المهر حق للمرأة بمجرد العقد، ويُقسَّم إلى مقدم مؤجل، ويُثبت في وثيقة الزواج. أما الشبكة فهي عرف لم ينص عليها القانون صراحةً، ويُكيِّفها القضاء بحسب نية الطرفين: جزءاً من المهر، أو هبة مشروطة بإتمام الزواج.",
+        "وفي فسخ الخطبة، الأصل أن من أخلّ بالوعد يتحمل ما ترتب على إخلاله من ضرر، مع رد ما دفع من مهر وشبكة إذا لم يتم العقد، مراعاةً للعرف ولسبب الفسخ.",
+        "ولهذا فإن تحديد طبيعة الشبكة في محضر أو رسالة وقت تقديمها يحمي الطرفين من نزاع لاحق."
+      ],
+      refs: [{ t: "قانون ١/٢٠٠٠ وقانون ٢٥/١٩٢٠ (المهر والحقوق المالية)", u: "https://alhasswalawfirm.com/law-library/law-1-2000" }],
+      note: "لا توجد قاعدة واحدة للمحاكم في الشبكة؛ الحكم يتوقف على تكييفها في كل واقعة. وثّق النية من البداية."
+    },
+    {
+      q: "ما أهم قواعد الميراث والوصية؟",
+      a: [
+        "الميراث يحكمه قانون المواريث رقم ٧٧ لسنة ١٩٤٣: تحدد فيه أصحاب الفروض وعصبات النسب والحجب والرد، ولا يثبت الإرث إلا بوفاة حقيقية أو حكمية وبحياة الوارث.",
+        "والوصية يحكمها القانون ٧١ لسنة ١٩٤٦، ومن أهم قواعده أن الوصية للوارث لا تنفذ إلا بإجازة باقي الورثة، وأن الوصية لا تجوز بأكثر من ثلث التركة لغير الوارث إلا بإجازة الورثة.",
+        "ويُشترط لنفاذ التصرفات على التركة أن تُسدد الديون أولاً، ثم تُنفَّذ الوصايا في حدود الثلث، ثم يُقسَّم الباقي على الورثة."
+      ],
+      refs: [
+        { t: "قانون الوصية ٧١/١٩٤٦", u: "https://alhasswalawfirm.com/law-library/law-71-1946" },
+        { t: "قانون المواريث ٧٧/١٩٤٣ (مرجع الأحكام)", u: "https://alhasswalawfirm.com/law-library/law-1-2000" }
+      ],
+      note: "قبل أي تقسيم: حصر الإرث الرسمي وإعلام الوراثة، وسداد الديون، ثم الوصايا، ثم القسمة. الترتيب ليس شكلياً."
+    },
+    {
+      q: "هل تغيّر قانون الأحوال الشخصية في ٢٠٢٦؟",
+      a: [
+        "حتى تاريخ آخر تحديث لهذا الموقع، النصوص السارية هي القانونان ٢٥ لسنة ١٩٢٠ و٢٥ لسنة ١٩٢٩ وقانون ١ لسنة ٢٠٠٠. أما مشروع قانون الأسرة الجديد فقد أحالته الحكومة إلى مجلس النواب، ويتضمن نحو ٣٥٥ مادة موزعة على أبواب الولاية على النفس والنفقة والأبناء، لكنه لم يصدر بعد.",
+        "ويعني ذلك عملياً أن أي دعوى تُقام اليوم تُحكم بالنصوص السارية، لا بالمشروع. ومن الخطأ الاحتجاج بمواد المشروع أمام المحكمة.",
+        "أما قانون الأحوال الشخصية للمسيحيين فهو ملف تشريعي قيد الإعداد ولم يصدر في صورة قانون نافذ."
+      ],
+      refs: [
+        { t: "مشروع قانون الأسرة الجديد (٣٥٥ مادة) — عرض تفصيلي", u: "https://www.hewarat.org/index.php/more/doc-laws/2026-04-14-11-34-54/item/1146-2026" },
+        { t: "تفاصيل المشروع — اليوم السابع، ديسمبر ٢٠٢٦", u: "https://www.youm7.com/story/2026/12/7/%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%A3%D8%B3%D8%B1%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-%D9%8A%D8%AD%D8%AF%D8%AF-%D9%86%D9%81%D9%82%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D8%AC-%D9%88%D8%A7%D9%84%D8%B3%D9%83%D9%86-%D8%AD%D8%AA%D9%89-%D8%A8%D9%84%D9%88%D8%BA/7644261" }
+      ],
+      note: "تابع الجريدة الرسمية: تاريخ نشر القانون هو ما يحدد سريانه، لا تاريخ إقراره في البرلمان."
+    }
+  ]
+});
+MIZAN.fields.push({
+  id: "commercial", num: "٠٤", title: "القانون التجاري",
+  intro: "الأوراق التجارية والشركات والإفلاس والتحكيم. المرجع الأساسي قانون التجارة رقم ١٧ لسنة ١٩٩٩ وقانون الشركات رقم ١٥٩ لسنة ١٩٨١.",
+  qs: [
+    {
+      q: "ما عقوبة الشيك بدون رصيد؟",
+      a: [
+        "المادة ٥٣٤ من قانون التجارة تعاقب بالحبس وبغرامة لا تجاوز خمسين ألف جنيه، أو بإحدى هاتين العقوبتين، كل من ارتكب عمداً أحد الأفعال الآتية: إصدار شيك ليس له مقابل وفاء قابل للصرف، أو استرداد كل الرصيد أو بعضه أو التصرف فيه بعد إصدار الشيك بحيث يصبح الباقي لا يفي بقيمته، أو إصدار أمر للمسحوب عليه بعدم صرف الشيك في غير الحالات المقررة قانوناً، أو تحرير شيك أو التوقيع عليه بسوء نية على نحو يحول دون صرفه.",
+        "والعقوبة تنسحب على من يظهّر أو يسلّم شيكاً يعلم أنه ليس له مقابل وفاء، أو يحصل على مقابل من المسحوب عليه بوسيلة غير مشروعة.",
+        "ولاحظ أن الجريمة عمدية: إذا لم يكن الساحب عالماً بعدم كفاية الرصيد انتفت الجريمة، وبقي الحق المدني في المطالبة بقيمة الشيك."
+      ],
+      refs: [{ t: "قانون التجارة ١٧/١٩٩٩ — المادة ٥٣٤", u: "https://fahmqanon.com/laws/17-1999/534" }],
+      note: "أرسل إخطاراً رسمياً بقيمة الشيك قبل الشكوى — كثير من الملفات تنتهي بالصلح إذا كان الإخطار موثقاً."
+    },
+    {
+      q: "هل أستطيع الامتناع عن صرف الشيك بسبب خلاف على الصفقة؟",
+      a: [
+        "لا. الشيك أداة وفاء مستقلة عن السبب الذي حُرر من أجله، ولا يجوز للساحب أن يحتج على حامل الشيك بأنه أصدره مقابل معاملة لم تتم أو التزام لم يُنفذ. المشرّع ينظر إلى الشيك كبديل عن النقود لا كوسيلة ضمان.",
+        "ولهذا فإن إصدار شيك بدون رصيد يُعد بذاته جريمة، بصرف النظر عن النزاع حول السبب. والنزاع التجاري يُفصل في دعوى مستقلة، لا بامتناع عن الوفاء بالشيك.",
+        "والاستثناء الوحيد العملي هو الدفوع المتعلقة بالشيك ذاته كأداة: كالتزوير في التوقيع، أو انعدام الصفة، أو انقضاء الحق بسبب التقادم."
+      ],
+      refs: [{ t: "جرائم الشيك في قانون التجارة المصري (تحليل ومبادئ)", u: "https://almqrr.com/%d8%ac%d8%b1%d8%a7%d8%a6%d9%85-%d8%a7%d9%84%d8%b4%d9%8a%d9%83-%d9%81%d9%8a-%d9%82%d8%a7%d9%86%d9%88%d9%86-%d8%a7%d9%84%d8%aa%d8%ac%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d8%b5%d8%b1%d9%8a/" }],
+      note: "إن كنت مديناً بصفقة متنازع عليها، فلا تُصدر شيكاً. وإذا أصدرته، فالتسوية المدنية لا توقف المسار الجنائي."
+    },
+    {
+      q: "ما أنواع الشركات في القانون المصري؟",
+      a: [
+        "قانون الشركات رقم ١٥٩ لسنة ١٩٨١ ينظم شركات الأموال والشخص: شركة المساهمة، وشركة التوصية بالأسهم، والشركة ذات المسؤولية المحدودة، وشركة الشخص الواحد، وشركات الأشخاص كشركة التضامن وشركة التوصية البسيطة.",
+        "وقد أعلنت وزارة الاستثمار في نوفمبر ٢٠٢٦ حزمة تعديلات على اللائحة التنفيذية للقانون بلغت ٤٨ تعديلاً تمس ٤٥ مادة، وهي الأكبر منذ صدور اللائحة، وتخص تبسيط إجراءات التأسيس والتسجيل وتمويل الشركات الناشئة.",
+        "واختيار الشكل القانوني ليس شكلياً: هو الذي يحدد مسؤولية الشريك، وطريقة الإدارة، والحد الأدنى لرأس المال، والالتزامات الضريبية والتأمينية."
+      ],
+      refs: [
+        { t: "تعديلات اللائحة التنفيذية لقانون الشركات ١٥٩/١٩٨١ — نوفمبر ٢٠٢٦ (الهيئة العامة للاستثمار)", u: "https://www.investinegypt.gov.eg/Arabic/NewsAndEvents/News/Pages/%D8%A8%D8%AD%D8%B6%D9%88%D8%B1-%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1-%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D9%85%D8%AF%D8%A8%D9%88%D9%84%D9%8A-%D8%B1%D8%A6%D9%8A%D8%B3-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D9%88%D8%A8%D9%85%D9%82%D8%B1-%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D9%8A%D8%B9%D9%84%D9%86-%D8%AD%D8%B2%D9%85%D8%A9-%D8%AA%D8%B9%D8%AF%D9%8A%D9%84%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-.aspx" }
+      ],
+      note: "قبل التأسيس: اسأل عن المسؤولية أولاً، ثم الضرائب، ثم طريقة الخروج من الشركة. الترتيب المعتاد معكوس عند كثير من الناس."
+    },
+    {
+      q: "ما الصلح الواقي من الإفلاس؟",
+      a: [
+        "قانون التجارة ١٧ لسنة ١٩٩٩ نظّم الصلح الواقي من الإفلاس كطريق يلجأ إليه التاجر قبل التوقف النهائي عن الدفع، بعرض مشروع صلح على دائنيه لتفادي الإفلاس وتنظيم الوفاء.",
+        "الإفلاس نفسه يقع على التاجر الذي يتوقف عن الوفاء بديونه التجارية، ويترتب عليه تدخل المحكمة وتعيين مدير تفليسة وتصفية الأموال وتوزيعها على الدائنين بحسب مراتب الامتياز.",
+        "وقد أُضيفت في السنوات الأخيرة مسارات لإعادة الهيكلة تتيح للشركات إعادة تنظيم ديونها بدلاً من التصفية، لأن الحفاظ على المشروع أفضل للاقتصاد وللدائنين."
+      ],
+      refs: [{ t: "قانون التجارة ١٧/١٩٩٩ (الإفلاس والصلح الواقي)", u: "https://fahmqanon.com/laws/17-1999/534" }],
+      note: "التوقيت هو كل شيء: من يبدأ الصلح قبل توقف الدفع يحتفظ بخيارات أكثر ممن ينتظر حتى يرفع دائن دعوى الإفلاس."
+    },
+    {
+      q: "ما الفرق بين الكمبيالة والسند لأمر؟",
+      a: [
+        "الكمبيالة أمر صادر من الساحب إلى المسحوب عليه بأن يدفع مبلغاً معيناً للحامل أو لأمره في تاريخ محدد. والسند لأمر تعهد مباشر من محرره بأن يدفع هو نفسه المبلغ للحامل.",
+        "في الكمبيالة يكون الساحب دائناً للمسحوب عليه عادةً، وفي السند لأمر يكون المحرر مديناً أصلياً. والفرق يظهر عند الاحتجاج والتنفيذ: لكل ورقة إجراءات احتجاج في مواعيد محددة، وإهمالها قد يُسقط حق الرجوع على الموقعين.",
+        "وكلاهما ورقة تجارية قابلة للتظهير، ويستفيد حاملها الحسن النية من قوة الورقة التجارية في الإثبات والتنفيذ."
+      ],
+      refs: [{ t: "قانون التجارة ١٧/١٩٩٩ — الأوراق التجارية", u: "https://fahmqanon.com/laws/17-1999/534" }],
+      note: "احترم مواعيد الاحتجاج: تأخير يوم واحد قد يسقط حقك في الرجوع على المظهرين."
+    },
+    {
+      q: "ما اختصاص المحاكم الاقتصادية؟",
+      a: [
+        "قانون المحاكم الاقتصادية رقم ١٢٠ لسنة ٢٠٠٨ أنشأ محاكم متخصصة تنظر الدعاوى التجارية والاقتصادية: المنازعات التجارية والمدنية الناشئة عن تطبيق قوانين التجارة والشركات والملكية الفكرية والمنافسة، والمنازعات المتعلقة بالأوراق التجارية، والدعاوى الجنائية المرتبطة بها.",
+        "ولها دوائر استئناف داخل المحكمة نفسها، وهو ما يقصّر مدة التقاضي في المنازعات التجارية.",
+        "والاختصاص يُحدَّد بقيمة الدعوى ونوعها، ولذلك يجب التحقق من النص الحالي وقواعد الاختصاص قبل إقامة الدعوى، لا الاعتماد على العرف المتداول."
+      ],
+      refs: [{ t: "قانون المحاكم الاقتصادية ١٢٠/٢٠٠٨ (الإطار العام)", u: "https://alhasswalawfirm.com/law-library/law-58-1937" }],
+      note: "أخطاء الاختصاص تُكلّف شهوراً. تحقق من قيمة الدعوى ونوعها قبل الصياغة."
+    },
+    {
+      q: "كيف يعمل التحكيم كبديل للقضاء؟",
+      a: [
+        "قانون التحكيم في المواد المدنية والتجارية رقم ٢٧ لسنة ١٩٩٤ ينظم التحكيم الاتفاقي: يبرم الطرفان اتفاقاً مكتوباً على اللجوء إلى التحكيم في نزاع محدد أو في نزاعات مستقبلية تنشأ عن علاقة قانونية معينة.",
+        "ويسري القانون على كل تحكيم قائم وقت نفاذه أو يبدأ بعده، ولو استند إلى اتفاق تحكيم سابق. ويشترط أن يكون المحكم ذا أهلية، وأن يتفق الطرفان على عدد المحكمين وطريقة تعيينهم، وإلا طُبقت القواعد المقررة قانوناً.",
+        "وحكم التحكيم ملزم ولا يُطعن فيه بالاستئناف، وإنما يُطلب بطلانه أمام المحكمة المختصة في أضيق الحدود التي رسمها القانون، أو يُطلب تنفيذه بعد التصديق عليه."
+      ],
+      refs: [{ t: "قانون التحكيم ٢٧/١٩٩٤", u: "https://fahmqanon.com/laws/27-1994" }],
+      note: "راجع بند التحكيم في العقد قبل التوقيع: نطاقه، مكانه، لغة التحكيم، وقانون الموضوع. البند الرديء أغلى من غيابه."
+    },
+    {
+      q: "كيف أحمي علامتي التجارية؟",
+      a: [
+        "قانون حماية الملكية الفكرية رقم ٨٢ لسنة ٢٠٠٢ ينظم تسجيل العلامات التجارية وحمايتها. الحق في العلامة يُكتسب بالتسجيل لدى الجهة المختصة، ويُمنح الحماية لمدة قابلة للتجديد.",
+        "والتسجيل يمنح صاحبه حقاً في منع الغير من استعمال علامة مماثلة أو مقلدة في نفس المنتجات أو خدمات مشابهة، ويُتيح له رفع دعوى مدنية وتعويض، مع إمكانية الشكوى الجنائية في حالات التقليد.",
+        "والأهم عملياً: البحث في السجلات قبل اختيار العلامة، لأن التسجيل اللاحق لعلامة مشابهة قد يُرفض أو يُلغى."
+      ],
+      refs: [{ t: "قانون حماية الملكية الفكرية ٨٢/٢٠٠٢ (الإطار العام)", u: "https://alhasswalawfirm.com/law-library/law-58-1937" }],
+      note: "سجّل العلامة قبل أن تبدأ التسويق، لا بعده. الإعلان قبل التسجيل يفتح باباً للمزاحمة."
+    }
+  ]
+});
+MIZAN.fields.push({
+  id: "labor", num: "٠٥", title: "قانون العمل",
+  intro: "علاقة العمل في القطاع الخاص يحكمها الآن قانون العمل رقم ١٤ لسنة ٢٠٢٥، الذي أُلغى القانون ١٢ لسنة ٢٠٠٣ ويُعمل به من ١ سبتمبر ٢٠٢٥. الأرقام التالية من نصوصه السارية.",
+  qs: [
+    {
+      q: "كم ساعة العمل القانونية؟",
+      a: [
+        "المادة ١١٧: لا يجوز تشغيل العامل تشغيلاً فعلياً أكثر من ثماني ساعات في اليوم، أو ثمانٍ وأربعين ساعة في الأسبوع، ولا تدخل فيها الفترات المخصصة لتناول الطعام والراحة. ويجوز بقرار من الوزير المختص تخفيض الحد الأقصى لبعض فئات العمال أو الصناعات.",
+        "والمادة ١١٨ توجب فترة أو أكثر للطعام والراحة لا تقل في مجموعها عن ساعة. والعمل الإضافي له أجر إضافي محدد قانوناً، ولا يجوز أن يصبح قاعدة بدل الأجر الأساسي.",
+        "ومن المهم أن حساب الساعات لا يشمل وقت الراحة، فالعامل الذي يمكث عشر ساعات في مكان العمل لا يُعد عاملاً عشر ساعات."
+      ],
+      refs: [{ t: "قانون العمل ١٤/٢٠٢٥ — المادة ١١٧ (ساعات العمل)", u: "https://gafiadmin.gafi.gov.eg/media/jz4bqksd/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%B1%D9%82%D9%85-14-%D9%84%D8%B3%D9%86%D8%A9-2025.pdf" }],
+      note: "احتفظ بسجل الحضور والانصراف: هو دليلك في أي مطالبة بأجر إضافي."
+    },
+    {
+      q: "كم رصيد الإجازة السنوية؟",
+      a: [
+        "المادة ١٢٤ تحدد الإجازة السنوية بأجر على النحو الآتي: خمسة عشر يوماً في السنة الأولى، وواحد وعشرون يوماً اعتباراً من السنة الثانية، وثلاثون يوماً لمن أمضى عشر سنوات كاملة لدى صاحب عمل أو أكثر أو تجاوزت سنه خمسين عاماً، وخمسة وأربعون يوماً للأشخاص ذوي الإعاقة والأقزام.",
+        "ولا تدخل في حساب الإجازة أيام عطلات الأعياد والمناسبات الرسمية ولا الراحة الأسبوعية. وإذا قلت مدة الخدمة عن سنة تكون الإجازة بنسبة المدة التي قضاها العامل، بشرط أن يكون قد أمضى ستة أشهر على الأقل في خدمة صاحب العمل.",
+        "وهذا يعني أن من يعمل أقل من ستة أشهر لا يستحق إجازة سنوية بهذا النص، مع بقاء حقوقه الأخرى."
+      ],
+      refs: [{ t: "قانون العمل ١٤/٢٠٢٥ — المادة ١٢٤ (الإجازات)", u: "https://fahmqanon.com/laws/14-2025/124" }],
+      note: "راجع كشف الإجازات في نهاية كل سنة: الرصيد غير المستنزل يُطالب به عند انتهاء الخدمة."
+    },
+    {
+      q: "ما مدة فترة الاختبار؟",
+      a: [
+        "المادة ٩٠ تحدد فترة الاختبار في عقد العمل بمدة لا تزيد على ثلاثة أشهر، ولا يجوز تعيين العامل تحت الاختبار أكثر من مرة واحدة لدى صاحب عمل واحد.",
+        "فترة الاختبار ليست عقداً بلا حقوق: العامل فيها مستحق للأجر والتأمين والمعاملة القانونية، لكن إنهاء العقد خلالها أخف إجراءً من الإنهاء بعدها.",
+        "وتكرار تعيين العامل تحت الاختبار في الفترات نفسها مخالفة، ويُعتد بمدة الخدمة كاملة عند حساب الحقوق."
+      ],
+      refs: [{ t: "قانون العمل ١٤/٢٠٢٥ — المادة ٩٠", u: "https://fahmqanon.com/laws/14-2025/90" }],
+      note: "اطلب أن يكون العقد مكتوباً ويذكر فترة الاختبار صراحةً وتاريخ بدايتها."
+    },
+    {
+      q: "كيف يُنهى عقد العمل غير محدد المدة؟",
+      a: [
+        "المادة ١٥٦: إذا كان عقد العمل غير محدد المدة، جاز لأي من طرفيه إنهاؤه بشرط أن يُخطر الطرف الآخر كتابةً قبل الإنهاء بثلاثة أشهر. والمادة ١٥٧ تقرر أنه لا يجوز إنهاء العقد غير محدد المدة إلا بمبرر مشروع وكافٍ، وأن يكون الإنهاء في وقت مناسب لظروف العمل.",
+        "أي أن هناك شرطين: مبرر مشروع، وإخطار مكتوب قبل ثلاثة أشهر. والإخطار وحده لا يكفي إذا انعدام المبرر، والمبرر وحده لا يكفي إذا انعدم الإخطار.",
+        "وإذا كان الإنهاء من العامل، فله أن ينهي العقد بالإخطار نفسه، مع مراعاة التزاماته التعاقدية كعدم المنافسة إذا كانت مشروعة ومحددة."
+      ],
+      refs: [
+        { t: "قانون العمل ١٤/٢٠٢٥ — المادة ١٥٦", u: "https://fahmqanon.com/laws/14-2025/156" },
+        { t: "شرح الإنهاء والإخطار والتعويض (المادتان ١٥٧ و١٦٥)", u: "https://alhasswalawfirm.com/articles/dismissal-under-egypt-labour-law-no-142025-notice-compensation-and-the-labour-court" }
+      ],
+      note: "الإخطار يجب أن يكون مكتوباً وموثقاً. الإخطار الشفهي لا يُثبت، ومن ينكره يربح النزاع غالباً."
+    },
+    {
+      q: "ما التعويض عن الفصل غير المشروع؟",
+      a: [
+        "المادة ١٦٥: إذا أنهى صاحب العمل العقد غير محدد المدة لسبب غير مشروع، كان للعامل الحق في تعويض عما أصابه من ضرر بسبب هذا الإنهاء بما لا يقل عن أجر شهرين عن كل سنة من سنوات الخدمة، ولا يخل ذلك بحقه في المطالبة بباقي حقوقه المقررة قانوناً.",
+        "وتُعدّ من الأسباب غير المشروعة على سبيل المثال: انتساب العامل إلى منظمة نقابية أو مشاركته في نشاط نقابي، وممارسة صفة المفوض العمالي، وما في حكمها من أسباب تتصل بالحقوق الأساسية.",
+        "والحد الأدنى للتعويض هو أجر شهرين لكل سنة خدمة، ويجوز أن يزيد بحسب الضرر الذي يثبته العامل."
+      ],
+      refs: [{ t: "قانون العمل ١٤/٢٠٢٥ — المادة ١٦٥", u: "https://fahmqanon.com/laws/14-2025/165" }],
+      note: "احسب مدة الخدمة من تاريخ أول يوم مؤمَّن عليه، لا من تاريخ آخر عقد مكتوب."
+    },
+    {
+      q: "ما حكم العقد محدد المدة؟",
+      a: [
+        "المادة ١٥٤: ينتهي عقد العمل محدد المدة بانقضاء مدته. وإذا أُبرم العقد أو جُدد لمدة تزيد على خمس سنوات، جاز للعامل إنهاؤه دون تعويض عند انقضاء خمس سنوات، وذلك بعد إخطار صاحب العمل قبل الإنهاء بثلاثة أشهر.",
+        "وإذا استمرت العلاقة بعد انقضاء المدة دون تجديد مكتوب، فالتكييف قد يتغير إلى عقد غير محدد المدة بحسب ظروف العمل، وهو ما يفتح باب التعويض عن الإنهاء غير المشروع.",
+        "ولهذا فإن تجديد العقود محدد المدة بصورة متكررة دون مبرر موضوعي يُنظر إليه بقدر من التشدد."
+      ],
+      refs: [{ t: "قانون العمل ١٤/٢٠٢٥ — المادة ١٥٤", u: "https://eta.gov.eg/sites/default/files/2026-03/law.no_.14.of_.2025.pdf" }],
+      note: "احتفظ بكل العقود والملاحق: سلسلة التجديد هي التي تحدد تكييف العلاقة."
+    },
+    {
+      q: "ما حقوقي التأمينية بعد انتهاء الخدمة؟",
+      a: [
+        "التأمينات الاجتماعية يحكمها القانون ١٤٨ لسنة ٢٠١٩. العامل المؤمَّن عليه يستحق عند انتهاء الخدمة حقوقاً تشمل تعويض الدفعة الواحدة أو المعاش بحسب مدة الاشتراك وسن العامل، إضافة إلى حقوقه العمالية: أجر الإجازات غير المستنزلة، وبدل الإخطار، والتعويض إن كان الإنهاء غير مشروع.",
+        "وشرط الاستفادة أن تكون الاشتراكات مسددة فعلاً. ومن هنا تأتي أهمية مراجعة الموقف التأميني دورياً من خلال الهيئة القومية للتأمين الاجتماعي.",
+        "وإذا لم يُسجل العامل أصلاً، فهذه مخالفة تُطالب بها أمام المحكمة العمالية مع باقي الحقوق."
+      ],
+      refs: [{ t: "قانون التأمينات الاجتماعية ١٤٨/٢٠١٩ (الإطار العام)", u: "https://www.masrawy.com/news/news_egypt/details/2026/11/21/3081984/%D9%82%D8%A7%D9%86%d9%88%d9%86-%d8%a7%d9%84%d8%b9%d9%85%d9%84-%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af-%d8%aa%d8%b9%d8%b1%d9%81-%d8%b9%d9%84%d9%89-%d8%ad%d9%82%d9%88%d9%82%d9%83-%d9%81%d9%8a-%d8%a7%d9%84%d8%a5%d8%ac%d8%a7%d8%b2%d8%a7%d8%aa-%d9%88%d8%b3%d8%a7%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d9%85%d9%84-%d9%88%d8%a7%d9%84%d9%81%d8%b5%d9%84" }],
+      note: "اطلب «استمارة ٦» أو بيان المدة التأمينية قبل مغادرة العمل؛ الحصول عليها بعد سنة أصعب بكثير."
+    },
+    {
+      q: "ما خطوات رفع دعوى عمالية؟",
+      a: [
+        "القانون ١٤ لسنة ٢٠٢٥ أنشأ نظام المحاكم العمالية المتخصصة، وأحال إليها المنازعات العمالية. والخطوات العملية تبدأ بتوثيق العلاقة: عقد العمل، كشوف الأجور، سجل الحضور، مراسلات العمل، ثم إخطار صاحب العمل بمطالبتك.",
+        "بعدها تُرفع الدعوى أمام المحكمة العمالية المختصة بمقر العمل، مع طلبات محددة: الأجور المتأخرة، بدل الإخطار، التعويض، الإجازات، وشهادة الخبرة.",
+        "والمدد الزمنية مهمة: بعض المطالبات العمالية لها مواعيد سقوط قصيرة، ولذلك لا يُنصح بتأجيل الشكوى انتظاراً للصلح."
+      ],
+      refs: [{ t: "قانون العمل ١٤/٢٠٢٥ (المحاكم العمالية المتخصصة)", u: "https://gafiadmin.gafi.gov.eg/media/jz4bqksd/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%b9%d9%85%d9%84-%d8%b1%d9%82%d9%85-14-%d9%84%d8%b3%d9%86%d8%a9-2025.pdf" }],
+      note: "ابنِ ملفاً زمنياً: تاريخ التعيين، آخر أجر، تاريخ الإخطار، تاريخ الإنهاء. القاضي يقرأ الجدول قبل المرافعة."
+    }
+  ]
+});
+MIZAN.fields.push({
+  id: "rent", num: "٠٦", title: "الإيجار والعقاري",
+  intro: "أهم تطور تشريعي في هذا الملف هو القانون رقم ١٦٤ لسنة ٢٠٢٥ الذي ينهي عقود الإيجار القديم على مراحل. أما الإيجارات الجديدة فتحكمها حرية التعاقد في القانون المدني.",
+  qs: [
+    {
+      q: "ما الجديد في قانون الإيجار القديم؟",
+      a: [
+        "القانون رقم ١٦٤ لسنة ٢٠٢٥، المنشور في الجريدة الرسمية في ٤ أغسطس ٢٠٢٥، يسري على الأماكن المؤجرة لغرض السكنى والأماكن المؤجرة للأشخاص الطبيعية لغير غرض السكنى وفقاً لأحكام القانونين ٤٩ لسنة ١٩٧٧ و١٣٦ لسنة ١٩٨١.",
+        "وبحسب النص، تنتهي عقود إيجار الأماكن السكنية بعد سبع سنوات، وعقود الأماكن غير السكنية بعد خمس سنوات، ما لم يتفق الطرفان على إنهاء العلاقة قبل ذلك.",
+        "وهناك طعن دستوري منظور أمام المحكمة الدستورية العليا على القانون، أُجّل إلى جلسة ١٣ ديسمبر ٢٠٢٦. وحتى الآن لم يصدر حكم نهائي بعدم دستوريته، فالقانون قائم وساري، ومجرد رفع الدعوى الدستورية لا يوقف تطبيقه."
+      ],
+      refs: [
+        { t: "قانون ١٦٤/٢٠٢٥ — النص (الجريدة الرسمية)", u: "https://projects.sharkia.gov.eg/legislations/file/171" },
+        { t: "مواعيد انتهاء العقود رسمياً — المنصة الرسمية للعقارات", u: "https://blogs.realestate.gov.eg/ar/news/%D8%A8%D8%B9%D8%AF-%D8%AA%D8%B5%D8%AF%D9%8A%D9%82-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%B9%D9%84%D9%89-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%A5%D9%8A%D8%AC%D8%A7%D8%B1-%D8%A7%D9%84%D9%82/" },
+        { t: "الطعن الدستوري — جلسة ١٣ ديسمبر ٢٠٢٦", u: "https://www.banker.news/164895" }
+      ],
+      note: "لا تبنِ قراراً على شائعات السوشيال ميديا؛ راجع تاريخ نشر القانون ونصه، وتابع جلسة المحكمة الدستورية."
+    },
+    {
+      q: "هل ينطبق قانون الإيجار القديم على العقد الجديد؟",
+      a: [
+        "لا. القانون ١٦٤ لسنة ٢٠٢٥ يتناول العقود الخاضعة للقانونين ٤٩/١٩٧٧ و١٣٦/١٩٨١. أما الإيجارات التي تُبرم اليوم فتحكمها قواعد عقد الإيجار في القانون المدني ١٣١/١٩٤٨، وأساسها حرية التعاقد.",
+        "أي أن الأجرة والمدة والزيادة تُحدَّد بالاتفاق، ويجوز الاتفاق على مدة محددة أو غير محددة، وعلى الزيادة الدورية. ومعيار التمييز هو تاريخ العقد وأحكامه لا نوع العقار.",
+        "وهذا يعني أن المستأجر الجديد لا يستفيد من الامتيازات التشريعية القديمة، وأن المؤجر يستطيع الاتفاق على شروط السوق."
+      ],
+      refs: [{ t: "القانون المدني ١٣١/١٩٤٨ (عقد الإيجار)", u: "https://projects.sharkia.gov.eg/legislations/file/171" }],
+      note: "في العقود الجديدة: اكتب بند الزيادة السنوية وبند الإنهاء وبند الصيانة. الغياب هو مصدر كل نزاع."
+    },
+    {
+      q: "كيف أطلب إخلاء المستأجر؟",
+      a: [
+        "الإخلاء لا يقع بالإرادة المنفردة. يحتاج سبباً قانونياً — كعدم الوفاء بالأجرة، أو الإخلال الجسيم بشروط العقد، أو استعمال العين في غير ما أُجّرت له، أو الإضرار بالعين — ثم حكماً قضائياً.",
+        "والخطوات المعتادة: إخطار رسمي على يد محضر بسداد المتأخرات ومنح مهلة، ثم إقامة دعوى الإخلاء والطرد أمام المحكمة المختصة، ثم تنفيذ الحكم بعد صيرورته واجب النفاذ.",
+        "وفي حالات التأخر في الأجرة، كثير من القضايا تُحسم إذا سدد المستأجر قبل الحكم، لأن القضاء يوازن بين حق المؤجر في الأجرة وحق المستأجر في المسكن."
+      ],
+      refs: [{ t: "القانون المدني ١٣١/١٩٤٨ (التزامات المستأجر والإنهاء)", u: "https://projects.sharkia.gov.eg/legislations/file/171" }],
+      note: "الإخطار على يد محضر هو أول مستند في الدعوى؛ بدونه يبدأ النزاع من الصفر."
+    },
+    {
+      q: "هل يمكن زيادة الأجرة سنوياً؟",
+      a: [
+        "في الإيجارات الخاضعة للقواعد القديمة، الزيادة محددة بنسب قانونية وضوابط، وتحتاج مراجعة النص الساري وتاريخ العقد. وفي الإيجارات الجديدة، الزيادة اتفاقية: ما اتُّفق عليه في العقد هو المعتبر.",
+        "وقد قضت المحكمة الدستورية في مناسبات سابقة بعدم دستورية بعض نصوص تثبيت الأجرة، ومن هنا تأتي أهمية الرجوع إلى أحدث نص وأحدث حكم قبل المطالبة.",
+        "والقاعدة العملية: بند الزيادة المكتوب في العقد يحمي الطرفين من التقاضي كل عام."
+      ],
+      refs: [{ t: "قانون ١٦٤/٢٠٢٥ وقوانين الإيجار (الإطار العام)", u: "https://projects.sharkia.gov.eg/legislations/file/171" }],
+      note: "وثّق سداد الأجرة بإيصال أو تحويل بنكي — الإيصال يحمي المستأجر من دعوى الإخلاء بحجة عدم السداد."
+    },
+    {
+      q: "ما أهمية تسجيل العقد في الشهر العقاري؟",
+      a: [
+        "العقد غير المسجل يظل صحيحاً بين طرفيه، لكن التسجيل هو ما يمنحه الحجية تجاه الغير ويجعله قابلاً للاحتجاج به على من يشتري العين لاحقاً.",
+        "وفي الإيجارات الطويلة، التسجيل يحمي المستأجر من مفاجأة بيع العين أو رهنها. أما العقود القصيرة، فالشهرة العرفية قد تكفي عملياً لكنها أضعف في الإثبات.",
+        "والتسجيل يتطلب عقداً موثقاً ومستندات الملكية وسداد الرسوم المقررة."
+      ],
+      refs: [{ t: "قواعد الشهر العقاري والتوثيق (الإطار العام)", u: "https://projects.sharkia.gov.eg/legislations/file/171" }],
+      note: "العقود الطويلة بلا تسجيل تُدار على الثقة الشخصية؛ وهي أول ما ينكسر عند البيع أو الوفاة."
+    },
+    {
+      q: "ما حكم بيع العين المؤجرة؟",
+      a: [
+        "المشتري يخلف البائع في حقوقه والتزاماته تجاه المستأجر إذا كان العقد نافذاً في مواجهته — أي إذا كان مسجلاً أو ثابتاً بتاريخ سابق. ولا يجوز للمشتري أن يطرد المستأجر لمجرد شراء العين.",
+        "وفي الإيجارات القديمة، يبقى المستأجر في مكانه وفق القواعد الخاصة. وفي الإيجارات الجديدة، يلتزم المشتري بما في العقد من مدة وأجرة.",
+        "ولهذا فإن أي مشترٍ لعين مؤجرة يجب أن يقرأ العقود قبل الشراء، لأن وجود مستأجر يؤثر في قيمة العين وفي طريقة استعمالها."
+      ],
+      refs: [{ t: "القانون المدني ١٣١/١٩٤٨ (انتقال الحقوق والالتزامات)", u: "https://mohamedhamadlaw.com/legislation/civil-code/article-147" }],
+      note: "اطلب في الفحص النافي للجهالة نسخة من عقود الإيجار وإيصالات السداد قبل التوقيع."
+    },
+    {
+      q: "ما الفرق بين الإيجار المفروش وغير المفروش؟",
+      a: [
+        "الإيجار المفروش يتضمن منقولات وأثاثاً، وينتهي عادةً بانتهاء المدة المتفق عليها، ويخضع لقواعد تختلف عن الإيجار الخالي في بعض التفاصيل الإجرائية.",
+        "وفي كلا الحالتين يجب حصر المنقولات في محضر أو قائمة موقعة، وتحديد حالة العين عند التسليم، لأن الخلاف عند الإخلاء يدور غالباً على التلفيات.",
+        "والأفضل دائماً صورة موثقة أو فيديو لحالة الوحدة قبل التسليم."
+      ],
+      refs: [{ t: "القانون المدني ١٣١/١٩٤٨ (الإيجار وأحكامه)", u: "https://mohamedhamadlaw.com/legislation/civil-code/article-147" }],
+      note: "قائمة المنقولات الموقعة هي التي تحمي المؤجر في دعوى التعويض عن التلف."
+    }
+  ]
+});
+
+MIZAN.fields.push({
+  id: "admin", num: "٠٧", title: "القانون الإداري",
+  intro: "علاقة المواطن بالإدارة: القرار الإداري ورقابته القضائية، ودعوى الإلغاء ووقف التنفيذ، والموظف العام. الاختصاص لمجلس الدولة وفق القانون ٤٧ لسنة ١٩٧٢.",
+  qs: [
+    {
+      q: "كيف أطعن في قرار إداري؟",
+      a: [
+        "دعوى الإلغاء تُقام أمام محكمة القضاء الإداري (أو المحكمة الإدارية بحسب نوع القرار) خلال ستين يوماً من تاريخ نشر القرار في الجريدة الرسمية أو في النشرات التي تصدرها المصالح العامة أو إعلان صاحب الشأن به — المادة ٢٤ من قانون مجلس الدولة ٤٧ لسنة ١٩٧٢.",
+        "والتظلم إلى الهيئة الإدارية التي أصدرت القرار أو الهيئات الرئاسية يقطع سريان هذا الميعاد، ويجب أن يُبتّ في التظلم قبل مضي ستين يوماً من تاريخ تقديمه، وإذا صدر القرار بالرفض وجب أن يكون مسبباً.",
+        "فالميعاد هو أخطر ما في دعوى الإلغاء: فواته يعني سقوط الحق في الطعن، ولو كان القرار باطلاً."
+      ],
+      refs: [{ t: "قانون مجلس الدولة ٤٧/١٩٧٢ — المادة ٢٤", u: "https://fahmqanon.com/laws/47-1972/24" }],
+      note: "قدّم التظلم مكتوباً وموثقاً — التظلم الشفهي لا يقطع الميعاد ولا يُثبت."
+    },
+    {
+      q: "ما عيوب القرار الإداري التي تُبطله؟",
+      a: [
+        "القرار الإداري يُبنى على أركان: الاختصاص، والشكل، والسبب، والمحل، والغاية. والطعن يتناول أحد هذه الأركان أو أكثر.",
+        "عيب الاختصاص: أن يصدر القرار من غير الجهة المختصة أو يتجاوز حدودها. عيب الشكل: إغفال إجراء جوهري كالتسبيب أو الإخطار. عيب السبب: انعدام السبب أو خطأ في تقديره أو الغلو في استعمال السلطة. عيب المحل: أن يخالف القرار قاعدة قانونية أو يمس حقاً مكتسباً. عيب الغاية: أن يُصدر لتحقيق غرض شخصي لا للمصلحة العامة.",
+        "وفي الممارسة، أخطر العيوب وأكثرها نجاحاً في الدفاع هو عيب السبب، لأنه يتيح للقاضي مراجعة الوقائع التي بُني عليها القرار."
+      ],
+      refs: [{ t: "قانون مجلس الدولة ٤٧/١٩٧٢ (رقابة القضاء الإداري)", u: "https://fahmqanon.com/laws/47-1972/24" }],
+      note: "ابدأ من الأوراق: ما السبب المذكور في القرار؟ وهل هو ثابت في الملف؟ ملف بلا سند = عيب سبب."
+    },
+    {
+      q: "ما شروط وقف تنفيذ القرار الإداري؟",
+      a: [
+        "وقف التنفيذ إجراء مؤقت، ليس حكماً في أصل الحق. وتشترطه المحكمة عادةً بتوافر ثلاثة أمور: أن يكون الطعن في الإلغاء مقبولاً وجدياً، وأن يكون الإلغاء مرجحاً بحسب ظاهر الأوراق، وأن يترتب على التنفيذ ضرر مستعجل يصعب تداركه.",
+        "وقد تُضاف موازنة بين المصلتين: مصلحة الطاعن في التوقف، ومصلحة الإدارة في سير المرفق العام.",
+        "وطلب وقف التنفيذ يُقدَّم مع صحيفة الدعوى أو في مذكرة مستقلة، ويُفصل فيه على وجه السرعة."
+      ],
+      refs: [{ t: "قانون مجلس الدولة ٤٧/١٩٧٢ — نظام الطلبات العارضة والوقف", u: "https://fahmqanon.com/laws/47-1972/24" }],
+      note: "لا تطلب وقف التنفيذ بلا مستند يثبت الاستعجال؛ الطلب غير المسند يُرفض ويضعف الدعوى."
+    },
+    {
+      q: "ما حقوق الموظف العام في مواجهة الجزاء التأديبي؟",
+      a: [
+        "الموظف العام يخضع لقانون الخدمة المدنية رقم ٨١ لسنة ٢٠١٦، وهو القانون الساري مع تعديلاته اللاحقة. ويحدد القانون الجزاءات المقررة ودرجاتها وإجراءات توقيعها.",
+        "الأصل أن يوقع الجزاء بعد تحقيق مكتوب مع سماع أقوال الموظف، وأن يكون القرار مسبباً، وأن يكون متناسباً مع الفعل المخالف. ويحق للموظف التظلم إلى الجهة الأعلى ثم الطعن أمام المحاكم التأديبية أو محكمة القضاء الإداري بحسب الحال.",
+        "والمهم أن كل جزاء لا يُنفَّذ إلا بمراعاة إجراءات التحقيق والمواعيد المقررة قانوناً."
+      ],
+      refs: [
+        { t: "قانون الخدمة المدنية ٨١/٢٠١٦ — سارٍ", u: "https://mof.gov.eg/ar/legislation/legislation-5fe868ed7bfc600007cbeec5" },
+        { t: "قانون الخدمة المدنية وتعديلاته حتى ٢٠٢٦", u: "https://azizavocate.com/%d9%82%d8%a7%d9%86%d9%88%d9%86-%d8%a7%d9%84%d8%ae%d8%af%d9%85%d8%a9-%d8%a7%d9%84%d9%85%d8%af%d9%86%d9%8a%d8%a9-%d8%b1%d9%82%d9%85-81-%d9%84%d8%b3%d9%86%d8%a9-2016/" }
+      ],
+      note: "اطلب صورة من التحقيق قبل توقيعك على أي إفادة، ولا توقّع على محضر لم تقرأه."
+    },
+    {
+      q: "ما خصوصية العقود الإدارية؟",
+      a: [
+        "العقد الإداري يخضع لقواعد القانون الإداري، وأهمها أن للإدارة سلطات لا تُقابلها في العقود المدنية: سلطة الرقابة والتوجيه، وسلطة تعديل شروط العقد منفردة بشرط التعويض العادل، وسلطة توقيع جزاءات تعاقدية.",
+        "وفي المقابل يلتزم المتعاقد بالاستمرار في تنفيذ العقد وفق مبدأ استمرار المرفق العام، وله حق التعويض عن الإخلال بالتوازن المالي للعقد، وعن الظروف الطارئة، وعن العمل الإضافي.",
+        "ولهذا فإن العقود الإدارية ليست «عقداً حراً»: هي عقد بين طرفين، لكنها تنطوي على امتيازات قانونية للسلطة العامة."
+      ],
+      refs: [{ t: "قانون مجلس الدولة ٤٧/١٩٧٢ (المنازعات الإدارية والعقود)", u: "https://fahmqanon.com/laws/47-1972/24" }],
+      note: "قبل توقيع أي عقد مع جهة حكومية: راجع بند تعديل الأسعار وبند التسوية وبند التحكيم."
+    },
+    {
+      q: "ما اختصاصات مجلس الدولة؟",
+      a: [
+        "مجلس الدولة هو الجهة القضائية المختصة بالمنازعات الإدارية، ويضم محكمة القضاء الإداري والمحاكم الإدارية والمحاكم التأديبية والمحكمة الإدارية العليا، إضافة إلى جهات الرأي والفتوى.",
+        "ويختص بنظر دعاوى الإلغاء والتعويض عن أعمال الإدارة، ومنازعات العقود الإدارية، والطعون التأديبية، والمنازعات الانتخابية في الحدود التي يقررها القانون.",
+        "والمحكمة الإدارية العليا هي قمة القضاء الإداري، وتنظر الطعون في أحكام محكمة القضاء الإداري والمحاكم التأديبية للأسباب التي يحددها القانون."
+      ],
+      refs: [{ t: "قانون مجلس الدولة ٤٧/١٩٧٢", u: "https://abdelazizandpartners.com/legal-library/state-council-47-1972/" }],
+      note: "اختيار المحكمة داخل مجلس الدولة يعتمد على نوع القرار وقيمته؛ الخطأ هنا يعني إحالة تُكلّف وقتاً."
+    }
+  ]
+});
+MIZAN.situations = [
+  {
+    tag: "الاستيقاف", title: "«وقفني في الشارع وأنا ماشي»",
+    fact: "رجل أمن أوقفك في الشارع وطلب بطاقتك وسألك إلى أين تذهب. لم تحدث جريمة ولم يحدث شيء يستدعي التوقف.",
+    rule: "الاستيقاف إجراء استدلالي مشروع حين يضع الشخص نفسه في موضع الريب بسلوكه الظاهر، وحين تنبئ الحالة عن ضرورة التحقق من حقيقته. أما مجرد وقوف شخص في الشارع فلا يصنع ريباً. والاستيقاف لا يبيح تعرضاً مادياً للشخص.",
+    action: "أعطِ بياناتك بهدوء إن طُلبت، واسأل عن سبب الاستيقاف، ولا توقّع على محضر لم تقرأه. إن تجاوز الإجراء حد الاستيقاف إلى قبض أو تفتيش، فدوّن الأسماء والأرقام والوقت — هذا ما يُبنى عليه الدفع بالبطلان لاحقاً.",
+    refs: [{ t: "الإجراءات الجنائية — المادة ٢٤", u: "https://fahmqanon.com/laws/150-1950/24" }]
+  },
+  {
+    tag: "التفتيش", title: "«فتشوني في الشارع ولقوا معايا حاجة»",
+    fact: "بعد استيقاف قصير، فتشك رجل الأمن ووجد معك شيئاً يُتهم به.",
+    rule: "التفتيش الشخصي لا يجوز إلا في الأحوال التي يجوز فيها القبض قانوناً، أو بإذن من النيابة، أو في نطاق ضبط مشروع. والاستيقاف وحده لا يبيح التفتيش، إلا إذا كشف عن حالة تلبس.",
+    action: "اطلب في التحقيق بيان الإجراء السابق للتفتيش: هل كان هناك قبض صحيح؟ هل كان هناك تلبس؟ ومن أمر بالتفتيش؟ ثم ادفع ببطلان التفتيش وببطلان الدليل المستمد منه، لأن البطلان يمتد إلى ثمرة الإجراء الباطل.",
+    refs: [{ t: "الإجراءات الجنائية — المادة ٤٦", u: "https://fahmqanon.com/laws/150-1950/46" }]
+  },
+  {
+    tag: "المسكن", title: "«دخلوا بيتي وفتشوا بدون إذن»",
+    fact: "حضر رجال سلطة إلى مسكنك وفتشوه، ولم يكن هناك إذن من النيابة ولا حالة تلبس ولا خطر.",
+    rule: "للمنازل حرمة دستورية: لا دخول ولا تفتيش إلا بأمر قضائي مسبب يحدد المكان والتوقيت والغرض، أو في حالات الخطر والاستغاثة. والقانون العادي لا يبيح الدخول إلا في الأحوال المبينة فيه أو طلب المساعدة من الداخل أو الحريق والغرق وما شابه.",
+    action: "احتفظ بأي ورقة أو أمر عُرض عليك، وسجّل أسماء الحاضرين وأرقامهم وتوقيت الدخول والخروج. ثم قدّم الدفع ببطلان التفتيش، وبيّن أن البطلان يمتد إلى كل ما ضُبط، لأنه لم يكن هناك سند قانوني أصلاً.",
+    refs: [
+      { t: "الدستور — المادة ٥٨", u: "https://masaar.net/ar/egypt_laws/%D8%A7%D9%84%D9%85%D8%A7%D8%AF%D8%A9-58-%D9%85%D9%86-%D8%A7%D9%84%D8%AF%D8%B3%D8%AA%D9%88%D8%B1-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D8%A7%D9%84%D8%B5%D8%A7%D8%AF%D8%B1-%D8%B9%D8%A7%D9%85-2014/" },
+      { t: "الإجراءات الجنائية — المادة ٤٩", u: "https://fahmqanon.com/laws/150-1950/49" }
+    ]
+  },
+  {
+    tag: "القبض", title: "«قبضوا عليّ في مشاجرة»",
+    fact: "حدثت مشاجرة في الشارع، وحضر رجال الشرطة وقبضوا على من كان حاضراً، ومنهم أنت.",
+    rule: "القبض في التلبس مشروط بأن تكون الجريمة جناية أو جنحة معاقباً عليها بالحبس أكثر من ثلاثة أشهر، وأن توجد دلائل كافية على اتهام الشخص الحاضر. مجرد وجودك في مكان المشاجرة ليس دليلاً على مشاركتك.",
+    action: "الدفاع يبدأ من التكييف: ما الجريمة؟ وما العقوبة المقررة لها؟ وهل كانت هناك دلائل قبل القبض أم بعده؟ ثم يُناقش توقيت عرضك على النيابة، لأنه يجب أن يكون خلال أربع وعشرين ساعة.",
+    refs: [
+      { t: "الإجراءات الجنائية — المادة ٣٤", u: "https://fahmqanon.com/laws/150-1950/34" },
+      { t: "الدستور — المادة ٥٤", u: "https://saadfathy.com/%d8%a7%d9%84%d9%82%d8%a8%d8%b6-%d8%a8%d8%af%d9%88%d9%86-%d8%a5%d8%b0%d9%86-%d9%86%d9%8a%d8%a7%d8%a8%d8%a9-%d9%85%d8%aa%d9%89-%d9%8a%d8%ac%d9%88%d8%b2-%d9%88%d9%85%d8%aa%d9%89-%d9%8a%d9%83%d9%88%d9%86/" }
+    ]
+  },
+  {
+    tag: "السيارة", title: "«فتشوا العربية»",
+    fact: "أوقفوا سيارتك في كمين، وطلبوا فتح الصندوق وتفتيش السيارة، ولم يكن هناك إذن ولا تلبس.",
+    rule: "السيارة ليست مسكناً، لكنها في كثير من الأحوال امتداد لحرية الشخص وحرمة خصوصيته. التفتيش يقوم على سند: إذن من النيابة، أو حالة تلبس، أو ضبط أشياء ظاهرة للعيان من الخارج. والرفض المجرد لا يصنع تلبساً.",
+    action: "اسأل عن سند التفتيش، واطلب إثباته في المحضر. إن ضُبط شيء بلا سند، فالدفع بالبطلان هو الطريق، مع الطعن على محضر الضبط إن أغفل ذكر سبب التفتيش.",
+    refs: [{ t: "الإجراءات الجنائية — المادتان ٤٦ و٤٩", u: "https://fahmqanon.com/laws/150-1950/46" }]
+  },
+  {
+    tag: "المرأة", title: "«ست بتتفتش»",
+    fact: "طُلب من امرأة أن تُفتش، وحضر رجل للتفتيش.",
+    rule: "المادة ٤٦ صريحة: إذا كان المتهم أنثى وجب أن يكون التفتيش بمعرفة أنثى يندبها لذلك مأمور الضبط القضائي. هذا ضمان إجرائي لا يجوز إغفاله.",
+    action: "الدفع بالبطلان هنا قوي جداً، لأن النص آمر. ويُضاف إليه إن كان التفتيش قد جرى في مكان غير مناسب أو أمام الغير، فذلك مساس بالكرامة يزيد من جسامة المخالفة.",
+    refs: [{ t: "الإجراءات الجنائية — المادة ٤٦", u: "https://fahmqanon.com/laws/150-1950/46" }]
+  },
+  {
+    tag: "المحضر", title: "«كتبوا محضر وأنا مش فاهم»",
+    fact: "طُلب منك التوقيع على محضر مكتوب بسرعة، وأمامك أسئلة لم تفهم مغزاها.",
+    rule: "التوقيع على المحضر يعني أنك قرأت ما فيه وأقررت به. والقرينة البراءة تمنحك الحق في الصمت، وعدم إلزام نفسك بإفادة، والاستعانة بمحامٍ.",
+    action: "اقرأ المحضر كاملاً قبل التوقيع، واطلب إضافة ما تراه ضرورياً، ولا توقّع على فراغ أو على بياض. إن كان المحضر خاطئاً، فاطلب إثبات ملاحظاتك في نفس المحضر أو في محضر مستقل.",
+    refs: [{ t: "الدستور — المادتان ٥٤ و٩٦", u: "https://lexora.vip/constitution/%D8%A7%D9%84%D9%85%D8%A7%D8%AF%D8%A9-96/" }]
+  },
+  {
+    tag: "الاحتجاز", title: "«مش قادر أوصل لمحامي»",
+    fact: "أُلقي القبض على شخص، ومُنع من الاتصال بأهله أو بمحاميه، وجلس في مركز الشرطة أكثر من يوم.",
+    rule: "الدستور يمنح من تُقيد حريته حق الاتصال بذويه ومحاميه، ويوجب عرضه على السلطة القضائية خلال أربع وعشرين ساعة. تجاوز هذه المدة أو منع الاتصال مخالفة تستوجب المساءلة.",
+    action: "أول ما يُطلب: كشف بالحراسة وتوقيت القبض وتوقيت العرض على النيابة. ثم تُقدَّم شكوى إلى النيابة العامة عن الاحتجاز المخالف، وتُستخدم التواريخ كدليل في الموضوع.",
+    refs: [{ t: "الدستور — المادة ٥٤", u: "https://saadfathy.com/%d8%a7%d9%84%d9%82%d8%a8%d8%b6-%d8%a8%d8%af%d9%88%d9%86-%d8%a5%d8%b0%d9%86-%d9%86%d9%8a%d8%a7%d8%a8%d8%a9-%d9%85%d8%aa%d9%89-%d9%8a%d8%ac%d9%88%d8%b2-%d9%88%d9%85%d8%aa%d9%89-%d9%8a%d9%83%d9%88%d9%86/" }]
+  }
+];
+
+MIZAN.career = [
+  { t: "التخصص قبل كل شيء", b: "المحامي الذي يعرف كل شيء معرفة سطحية يخسر أمام من يعرف تخصصاً واحداً معرفة عميقة. اختر فرعاً (جنائي، عقاري، شركات، عمل) وابنِ فيه مرجعاً شخصياً من الأحكام والمذكرات، ثم توسّع ببطء." },
+  { t: "اقرأ النص لا الملخص", b: "الملخصات تُنشئ فهماً من الدرجة الثانية. افتح الجريدة الرسمية والنص الكامل للمادة، واقرأ تاريخ آخر تعديل. كثير من الأخطاء المهنية سببها نص قديم محفوظ من أيام الدراسة." },
+  { t: "احفظ الأحكام لا المواد فقط", b: "المحكمة تحكم بالوقائع والنصوص معاً. سجّل حيثيات أحكام النقض التي تقرأها: العبارة التي استند إليها الحكم قد تكون هي مفتاح قضيتك." },
+  { t: "الملف هو القضية", b: "ملف مرتب بالتاريخ، وبه فهرس مستندات، ونسخة إلكترونية ممسوحة ضوئياً، يوفّر عليك ساعات في الجلسة. الفوضى تُنتج أخطاء إجرائية، والأخطاء الإجرائية تُخسر القضايا السليمة." },
+  { t: "المرافعة الطويلة ليست قوة", b: "القاضي يسمع عشرات القضايا في الجلسة. مذكرة من صفحتين محددة الطلبات أقوى من عشرين صفحة بلا بوصلة. ابدأ بالطلب، ثم السبب، ثم السند." },
+  { t: "اكتب مذكرتك كأنها ستُقرأ وحدها", b: "كثير من الأحكام تُبنى على المذكرات لا على المرافعة الشفهية. اجعل المذكرة تحمل الواقعة، والتكييف، والدفاع، والطلبات، والمستندات المشار إليها بأرقامها." },
+  { t: "الصدق مع الموكل استثمار", b: "أن تقول للموكل «قضيتك ضعيفة» أفضل من أن تعده بفوز مستحيل. الثقة تُبنى على التقييم الصادق، وتنكسر على الوعد الكاذب. والوضوح في البداية يوفّر نزاعاً في النهاية." },
+  { t: "الأتعاب تُكتب ولا تُقال", b: "اتفاق الأتعاب المكتوب الذي يحدد المقابل، وما يشمله (أتعاب المرافعة، المصروفات، الخبرة، الطعون)، يحمي الطرفين. الاتفاقات الشفهية في الأتعاب أكثر مصدر للشكاوى المهنية." },
+  { t: "السرية ليست خياراً", b: "ما يعرفه المحامي عن موكله يظل في دائرة السرية المهنية، وهي التزام مقرر في قانون المحاماة ١٧ لسنة ١٩٨٣. ولا يجوز استعمال هذه المعلومات لتحقيق مصلحة للمحامي أو لغيره." },
+  { t: "تعارض المصالح يُرفض", b: "لا تقبل تمثيل طرفين متعارضين، ولا تمثيل خصم لموكل سابق في ذات الموضوع. القبول هنا يهدد صحة العمل ويضعف الموقف أمام المحكمة." },
+  { t: "احترم المواعيد", b: "المواعيد الإجرائية — ستون يوماً للطعن الإداري، مواعيد الاحتجاج في الأوراق التجارية، مواعيد الطعن في الأحكام — لا تُمدد بالمجاملة. تأجيل الجلسة مهارة، وفوات الميعاد كارثة." },
+  { t: "ابنِ سمعة لا شعارات", b: "المحامي الناجح يُعرَف بالعمل: أحكام تُنشر، مذكرات تُقرأ، وموكلون يعودون. الإعلان المبالغ فيه يجذب قضايا لا تُناسبك، ويصنع توقعات لا يمكن الوفاء بها." },
+  { t: "نظّم مكتبك كما تنظّم قضية", b: "أجندة مواعيد، ونظام أرشفة، ومحاسبة للمصاريف، ومتابعة للرسوم والدمغات. المكتب المنظم يعمل بلا حضورك، والمكتب الفوضوي يستهلكك." },
+  { t: "تعلّم من الخصم", b: "أقوى المذكرات التي ستقرأها قد تكون مذكرات خصمك. اقرأها لتتعلم صياغتها، ولتعرف نقاط ضعفك قبل أن يعرفها غيرك." }
+];
+MIZAN.about = {
+  title: "عن الموقع والمنهجية",
+  intro: "هذا الموقع مادة تعليمية منظمة، هدفها أن يجد الطالب والمحامي والمواطن القاعدة القانونية المصرية مشروحة بلغة واضحة، مع بيان مصدرها.",
+  blocks: [
+    {
+      h: "كيف كُتبت الإجابات",
+      p: [
+        "كل إجابة تُبنى على النص التشريعي أولاً. نُقلت أرقام المواد من نصوص منشورة ومتاحة للاطلاع، وأُرفق مع كل مادة رابط لموضعها في مصدر يمكن الرجوع إليه. وحيث لم يتيسر التحقق من رقم المادة، شُرحت القاعدة دون ذكر رقم، لأن ذكر رقم غير محقق أسوأ من عدم ذكره.",
+        "وقد راجعنا لكل ملف أكثر من مصدر: النص التشريعي، ثم شرح أو حكم أو تعليق من جهة قانونية معتبرة، ثم التحقق من تاريخ السريان وآخر تعديل."
+      ]
+    },
+    {
+      h: "الوضع القانوني حتى ديسمبر ٢٠٢٦",
+      p: [
+        "قانون الإجراءات الجنائية: القانون الساري هو ١٥٠ لسنة ١٩٥٠. صدر قانون جديد رقم ١٧٤ لسنة ٢٠٢٥ كان مقرراً العمل به في ١ أكتوبر ٢٠٢٦، ثم صدر القانون ١٦٠ لسنة ٢٠٢٦ بتأجيل بدء العمل به إلى ١ أكتوبر ٢٠٢٧. فكل ما في هذا الموقع من إجراءات جنائية مبني على القانون الساري الآن، مع الإشارة إلى التغيير القادم.",
+        "قانون العمل: القانون ١٤ لسنة ٢٠٢٥ ألغى القانون ١٢ لسنة ٢٠٠٣ ويُعمل به من ١ سبتمبر ٢٠٢٥، وهو المرجع في هذا القسم.",
+        "الإيجار: القانون ١٦٤ لسنة ٢٠٢٥ ينهي عقود الإيجار القديم بعد سبع سنوات للسكني وخمس لغير السكني، وهناك طعن دستوري منظور لم يُحسم بعد.",
+        "الأحوال الشخصية: النصوص السارية هي ٢٥/١٩٢٠ و٢٥/١٩٢٩ و١/٢٠٠٠، ومشروع قانون الأسرة الجديد في مجلس النواب ولم يصدر.",
+        "الشركات: القانون ١٥٩ لسنة ١٩٨١ سارٍ، وصدرت تعديلات واسعة على لائحته التنفيذية في نوفمبر ٢٠٢٦.",
+        "الخدمة المدنية: القانون ٨١ لسنة ٢٠١٦ سارٍ مع تعديلاته."
+      ]
+    },
+    {
+      h: "كيف تستعمل الموقع",
+      p: [
+        "استخدم البحث في أعلى الصفحة للوصول السريع إلى سؤال بعينه، أو تنقّل بين التخصصات من الشريط العلوي. كل سؤال يُفتح على إجابة مشروحة، ويظهر أسفلها السند القانوني برابط، ثم ملاحظة عملية من واقع الممارسة.",
+        "وقسم «مواقف عملية» مخصص للحالات المتكررة في الشارع وفي التحقيق، وهو مكتوب بمنطق المحامي: الواقعة، ثم القاعدة، ثم ما يجب فعله."
+      ]
+    }
+  ],
+  sources: [
+    {
+      h: "النصوص التشريعية",
+      items: [
+        { t: "قانون الإجراءات الجنائية ١٥٠/١٩٥٠ — المواد ٢٤، ٣٠، ٣٤، ٤٦، ٤٩", u: "https://fahmqanon.com/laws/150-1950/34" },
+        { t: "النص الكامل لقانون الإجراءات الجنائية ١٥٠/١٩٥٠", u: "https://ghazylaw.com/criminal-procedure-law/" },
+        { t: "قانون الإجراءات الجنائية الجديد ١٧٤/٢٠٢٥ — منشورات قانونية", u: "https://www.manshurat.org/content/qnwn-ljrt-ljnyy-rqm-174-lsn-2025" },
+        { t: "قانون العقوبات ٥٨/١٩٣٧ — المواد ٢٣٤، ٣٣٦، ٣٤١ والنص الكامل", u: "https://alhasswalawfirm.com/law-library/law-58-1937" },
+        { t: "القانون المدني ١٣١/١٩٤٨ — المادتان ١٤٧ و١٦٣ و٣٧٤", u: "https://fahmqanon.com/laws/131-1948/163" },
+        { t: "قانون ١/٢٠٠٠ — المادة ٢٠ (الخلع) والنص الكامل", u: "https://alhasswalawfirm.com/law-library/law-1-2000" },
+        { t: "قانون ٢٥/١٩٢٩ — المادتان ٦ و٢٠", u: "https://fahmqanon.com/laws/25-1929/20" },
+        { t: "قانون ٢٥/١٩٢٠ — المادة ٦", u: "https://fahmqanon.com/laws/25-1920/6" },
+        { t: "قانون الوصية ٧١/١٩٤٦", u: "https://alhasswalawfirm.com/law-library/law-71-1946" },
+        { t: "قانون التجارة ١٧/١٩٩٩ — المادة ٥٣٤ (الشيك)", u: "https://fahmqanon.com/laws/17-1999/534" },
+        { t: "قانون العمل ١٤/٢٠٢٥ — المواد ٩٠، ١١٧، ١٢٤، ١٥٦، ١٦٥", u: "https://fahmqanon.com/laws/14-2025/124" },
+        { t: "قانون العمل ١٤/٢٠٢٥ — النص الكامل (الجريدة الرسمية)", u: "https://eta.gov.eg/sites/default/files/2026-03/law.no_.14.of_.2025.pdf" },
+        { t: "قانون ١٦٤/٢٠٢٥ — إيجار الأماكن", u: "https://projects.sharkia.gov.eg/legislations/file/171" },
+        { t: "قانون مجلس الدولة ٤٧/١٩٧٢ — المادة ٢٤", u: "https://fahmqanon.com/laws/47-1972/24" },
+        { t: "قانون التحكيم ٢٧/١٩٩٤", u: "https://fahmqanon.com/laws/27-1994" },
+        { t: "قانون المحاماة ١٧/١٩٨٣", u: "https://fahmqanon.com/laws/17-1983" },
+        { t: "الدستور المصري ٢٠١٤ (معدل ٢٠١٩) — المواد ٥٤، ٥٨، ٩٦", u: "https://www.wipo.int/wipolex/ar/text/583662" }
+      ]
+    },
+    {
+      h: "جهات رسمية",
+      items: [
+        { t: "رئاسة الجمهورية — إصدار قانون الإجراءات الجنائية الجديد", u: "https://www.presidency.eg/ar/%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/news12112025/" },
+        { t: "الهيئة العامة للاستثمار — تعديلات اللائحة التنفيذية لقانون الشركات (نوفمبر ٢٠٢٦)", u: "https://www.investinegypt.gov.eg/Arabic/NewsAndEvents/News/Pages/%D8%A8%D8%AD%D8%B6%D9%88%D8%B1-%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1-%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D9%85%D8%AF%D8%A8%D9%88%D9%84%D9%8A-%D8%B1%D8%A6%D9%8A%D8%B3-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D9%88%D8%A8%D9%85%D9%82%D8%B1-%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D9%8A%D8%B9%D9%84%D9%86-%D8%AD%D8%B2%D9%85%D8%A9-%D8%AA%D8%B9%D8%AF%D9%8A%D9%84%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-.aspx" },
+        { t: "وزارة المالية — قانون الخدمة المدنية ٨١/٢٠١٦ (سارٍ)", u: "https://mof.gov.eg/ar/legislation/legislation-5fe868ed7bfc600007cbeec5" },
+        { t: "المنصة الرسمية للعقارات — مواعيد انتهاء عقود الإيجار القديم", u: "https://blogs.realestate.gov.eg/ar/news/%D8%A8%D8%B9%D8%AF-%D8%AA%D8%B5%D8%AF%D9%8A%D9%82-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%B9%D9%84%D9%89-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%A5%D9%8A%D8%AC%D8%A7%D8%B1-%D8%A7%D9%84%D9%82/" }
+      ]
+    },
+    {
+      h: "مراجع قانونية وتحليلات",
+      items: [
+        { t: "نقابة المحامين المصرية — شرح الإصرار والترصد", u: "https://egyls.com/%d8%aa%d8%b9%d8%b1%d9%81-%d8%b9%d9%84%d9%89-%d9%85%d8%b9%d9%86%d9%89-%d8%a7%d9%84%d8%a5%d8%b5%d8%b1%d8%a7%d8%b1-%d9%88%d8%a7%d9%84%d8%aa%d8%b1%d8%b5%d8%af-%d9%81%d9%89-%d8%ac%d8%b1%d9%8a%d9%85%d8%a9/" },
+        { t: "القبض بدون إذن نيابة — المادة ٥٤ من الدستور", u: "https://saadfathy.com/%d8%a7%d9%84%d9%82%d8%a8%d8%b6-%d8%a8%d8%af%d9%88%d9%86-%d8%a5%d8%b0%d9%86-%d9%86%d9%8a%d8%a7%d8%a8%d8%a9-%d9%85%d8%aa%d9%89-%d9%8a%d8%ac%d9%88%d8%b2-%d9%88%d9%85%d8%aa%d9%89-%d9%8a%d9%83%d9%88%d9%86/" },
+        { t: "جرائم الشيك واستقلال الشيك عن سببه", u: "https://almqrr.com/%d8%ac%d8%b1%d8%a7%d8%a6%d9%85-%d8%a7%d9%84%d8%b4%d9%8a%d9%83-%d9%81%d9%8a-%d9%82%d8%a7%d9%86%d9%88%d9%86-%d8%a7%d9%84%d8%aa%d8%ac%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d8%b5%d8%b1%d9%8a/" },
+        { t: "الإنهاء والتعويض في قانون العمل ١٤/٢٠٢٥ (المادتان ١٥٧ و١٦٥)", u: "https://alhasswalawfirm.com/articles/dismissal-under-egypt-labour-law-no-142025-notice-compensation-and-the-labour-court" },
+        { t: "الطعن الدستوري على قانون الإيجار — جلسة ١٣ ديسمبر ٢٠٢٦", u: "https://www.banker.news/164895" },
+        { t: "مشروع قانون الأسرة الجديد — عرض الأبواب والمواد", u: "https://www.hewarat.org/index.php/more/doc-laws/2026-04-14-11-34-54/item/1146-2026" }
+      ]
+    }
+  ],
+  disclaimer: "ما ورد في هذا الموقع مادة تعليمية للاطلاع العام، وليس استشارة قانونية ولا بديلاً عن محامٍ يدرس واقعة بعينها. القوانين تتغير، والأحكام تختلف باختلاف الوقائع؛ اعتمد على النص الساري في الجريدة الرسمية، وعلى رأي محامٍ مختص، قبل أي إجراء. آخر تحديث للمحتوى: ديسمبر ٢٠٢٦."
+};
+</script>
+<script>
+(function () {
+  "use strict";
+  var AR = ["٠","١","٢","٣","٤","٥","٦","٧","٨","٩"];
+  function toAr(n) {
+    var s = String(n), out = "";
+    for (var i = 0; i < s.length; i++) out += AR[+s[i]];
+    return out;
+  }
+  function esc(s) {
+    return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+  function norm(s) {
+    return String(s)
+      .replace(/[\u064B-\u0652\u0670\u0640]/g, "")
+      .replace(/[أإآٱ]/g, "ا")
+      .replace(/ى/g, "ي")
+      .replace(/ة/g, "ه")
+      .replace(/ؤ/g, "و")
+      .replace(/ئ/g, "ي")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+  var CHEV = '<svg class="q-chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
+
+  function basisHtml(refs) {
+    if (!refs || !refs.length) return "";
+    var parts = refs.map(function (r) {
+      return '<a href="' + esc(r.u) + '" target="_blank" rel="noopener">' + esc(r.t) + "</a>";
+    });
+    return '<div class="basis"><b>السند:</b> ' + parts.join(" · ") + "</div>";
+  }
+
+  function qaHtml(q, fieldId, idx) {
+    var id = "q-" + fieldId + "-" + idx;
+    var body = (q.a || []).map(function (p) { return "<p>" + p + "</p>"; }).join("");
+    var note = q.note ? '<div class="practice"><b>في الممارسة</b><br>' + esc(q.note) + "</div>" : "";
+    return '<article class="qa" id="' + id + '">' +
+      '<button class="q" type="button" aria-expanded="false" aria-controls="' + id + '-a">' +
+        '<span class="q-index">' + toAr(idx) + "</span>" +
+        '<span class="q-text">' + esc(q.q) + "</span>" + CHEV +
+      "</button>" +
+      '<div class="a" id="' + id + '-a" role="region"><div class="a-inner">' + body + basisHtml(q.refs) + note + "</div></div>" +
+      "</article>";
+  }
+
+  var sectionsEl = document.getElementById("sections");
+  var html = "";
+
+  (MIZAN.fields || []).forEach(function (f) {
+    var qs = (f.qs || []).map(function (q, i) { return qaHtml(q, f.id, i + 1); }).join("");
+    html += '<section class="field" id="' + f.id + '">' +
+      '<div class="field-head">' +
+        '<span class="field-num">القسم ' + f.num + "</span>" +
+        "<h2>" + esc(f.title) + "</h2>" +
+        "<p>" + esc(f.intro) + "</p>" +
+      "</div>" +
+      '<div class="qa-list">' + qs + "</div>" +
+      "</section>";
+  });
+
+  // situations
+  if (MIZAN.situations && MIZAN.situations.length) {
+    var cards = MIZAN.situations.map(function (s) {
+      return '<div class="scen-card" data-search="' + esc(norm(s.title + " " + s.fact + " " + s.rule + " " + s.action)) + '">' +
+        '<span class="tag">' + esc(s.tag) + "</span>" +
+        "<h3>" + esc(s.title) + "</h3>" +
+        "<dl>" +
+          "<dt>الواقعة</dt><dd>" + esc(s.fact) + "</dd>" +
+          "<dt>القاعدة</dt><dd>" + esc(s.rule) + "</dd>" +
+          "<dt>ما يفعله المحامي</dt><dd>" + esc(s.action) + "</dd>" +
+        "</dl>" + basisHtml(s.refs) + "</div>";
+    }).join("");
+    html += '<section class="field" id="situations">' +
+      '<div class="field-head"><span class="field-num">القسم ٠٨</span>' +
+      "<h2>مواقف عملية: الاستيقاف والتفتيش</h2>" +
+      "<p>ثماني حالات تتكرر فعلاً: ماذا يحدث، وما حكم القانون فيها، وما الذي يفعله المحامي خطوة بخطوة. هذه ليست فتاوى، بل تطبيق للقواعد المذكورة في قسم الجنائي.</p></div>" +
+      '<div class="scen">' + cards + "</div></section>";
+  }
+
+  // career
+  if (MIZAN.career && MIZAN.career.length) {
+    var pr = MIZAN.career.map(function (p) {
+      return '<div class="principle"><h3>' + esc(p.t) + "</h3><p>" + esc(p.b) + "</p></div>";
+    }).join("");
+    html += '<section class="field" id="career">' +
+      '<div class="field-head"><span class="field-num">القسم ٠٩</span>' +
+      "<h2>كيف تكون محامياً ناجحاً</h2>" +
+      "<p>أربعة عشر مبدأً عملياً، مستقاة من طبيعة العمل القضائي ومن أخلاقيات المهنة المقررة في قانون المحاماة. لا وعود بالنجاح السريع، بل ما يصنع محامياً يعتمد عليه الموكل.</p></div>" +
+      '<div class="principles">' + pr + "</div></section>";
+  }
+
+  // about
+  if (MIZAN.about) {
+    var ab = MIZAN.about;
+    var blocks = ab.blocks.map(function (b) {
+      return '<div class="panel"><h3>' + esc(b.h) + "</h3>" + b.p.map(function (t) { return "<p>" + esc(t) + "</p>"; }).join("") + "</div>";
+    }).join("");
+    var srcs = ab.sources.map(function (g) {
+      return '<div class="src-group"><h4>' + esc(g.h) + "</h4><ul>" +
+        g.items.map(function (it) {
+          return '<li><a href="' + esc(it.u) + '" target="_blank" rel="noopener">' + esc(it.t) + "</a></li>";
+        }).join("") + "</ul></div>";
+    }).join("");
+    html += '<section class="field" id="about">' +
+      '<div class="field-head"><span class="field-num">القسم ١٠</span>' +
+      "<h2>" + esc(ab.title) + "</h2><p>" + esc(ab.intro) + "</p></div>" +
+      blocks +
+      '<div class="panel"><h3>المصادر والمراجع</h3>' + srcs + "</div>" +
+      '<div class="disclaimer"><strong>تنبيه</strong><p>' + esc(ab.disclaimer) + "</p></div>" +
+      "</section>";
+  }
+
+  sectionsEl.innerHTML = html;
+
+  // accordion
+  sectionsEl.addEventListener("click", function (e) {
+    var btn = e.target.closest(".qa .q");
+    if (!btn) return;
+    var qa = btn.parentElement;
+    var open = qa.classList.toggle("open");
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+
+  // search
+  var input = document.getElementById("q");
+  var clearBtn = document.getElementById("clearBtn");
+  var resEl = document.getElementById("searchRes");
+  var emptyEl = document.getElementById("emptyState");
+  var items = [].slice.call(sectionsEl.querySelectorAll(".qa")).map(function (el) {
+    var txt = el.querySelector(".q-text").textContent + " " + el.querySelector(".a-inner").textContent;
+    return { el: el, txt: norm(txt) };
+  });
+  var scens = [].slice.call(sectionsEl.querySelectorAll(".scen-card")).map(function (el) {
+    return { el: el, txt: el.getAttribute("data-search") || "" };
+  });
+  var fields = [].slice.call(sectionsEl.querySelectorAll(".field"));
+
+  function applyFilter() {
+    var raw = input.value.trim();
+    var q = norm(raw);
+    clearBtn.style.display = raw ? "block" : "none";
+    if (q.length < 2) {
+      items.forEach(function (i) { i.el.classList.remove("hidden"); });
+      scens.forEach(function (s) { s.el.classList.remove("hidden"); });
+      fields.forEach(function (f) { f.classList.remove("hidden"); });
+      resEl.textContent = "";
+      emptyEl.style.display = "none";
+      return;
+    }
+    var hits = 0, opens = 0;
+    items.forEach(function (i) {
+      var m = i.txt.indexOf(q) > -1;
+      i.el.classList.toggle("hidden", !m);
+      if (m) {
+        hits++;
+        if (hits <= 4 && !i.el.classList.contains("open")) {
+          i.el.classList.add("open");
+          i.el.querySelector(".q").setAttribute("aria-expanded", "true");
+          opens++;
+        }
+      }
+    });
+    scens.forEach(function (s) {
+      var m = s.txt.indexOf(q) > -1;
+      s.el.classList.toggle("hidden", !m);
+      if (m) hits++;
+    });
+    fields.forEach(function (f) {
+      var visible = f.querySelectorAll(".qa:not(.hidden), .scen-card:not(.hidden)").length;
+      f.classList.toggle("hidden", visible === 0);
+    });
+    resEl.innerHTML = hits ? "نتائج البحث: <b>" + toAr(hits) + "</b> — تم فتح أول النتائج" : "لا نتائج مطابقة";
+    emptyEl.style.display = hits ? "none" : "block";
+  }
+  var t;
+  input.addEventListener("input", function () {
+    clearTimeout(t);
+    t = setTimeout(applyFilter, 130);
+  });
+  clearBtn.addEventListener("click", function () {
+    input.value = "";
+    applyFilter();
+    input.focus();
+  });
+  input.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") { input.value = ""; applyFilter(); }
+  });
+
+  // menu
+  var menuBtn = document.getElementById("menuBtn");
+  var topnav = document.getElementById("topnav");
+  if (menuBtn) {
+    menuBtn.addEventListener("click", function () {
+      var open = topnav.classList.toggle("open");
+      menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    topnav.addEventListener("click", function (e) {
+      if (e.target.tagName === "A") {
+        topnav.classList.remove("open");
+        menuBtn.setAttribute("aria-expanded", "false");
+      }
+    });
+  }
+
+  // active nav on scroll
+  var links = [].slice.call(document.querySelectorAll(".topnav a[href^='#'], .tabbar a[href^='#']"));
+  var targets = links.map(function (a) { return document.getElementById(a.getAttribute("href").slice(1)); }).filter(Boolean);
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        var id = en.target.id;
+        links.forEach(function (a) {
+          a.classList.toggle("on", a.getAttribute("href") === "#" + id);
+        });
+      });
+    }, { rootMargin: "-45% 0px -50% 0px" });
+    targets.forEach(function (t) { io.observe(t); });
+  }
+
+  // back to top
+  var toTop = document.createElement("button");
+  toTop.className = "to-top";
+  toTop.setAttribute("aria-label", "أعلى الصفحة");
+  toTop.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>';
+  document.body.appendChild(toTop);
+  toTop.addEventListener("click", function () { window.scrollTo({ top: 0, behavior: "smooth" }); });
+  window.addEventListener("scroll", function () {
+    toTop.classList.toggle("show", window.scrollY > 700);
+  }, { passive: true });
+
+  // open from hash
+  if (location.hash && location.hash.length > 1) {
+    var el = document.getElementById(location.hash.slice(1));
+    if (el && el.classList.contains("qa")) {
+      el.classList.add("open");
+      el.querySelector(".q").setAttribute("aria-expanded", "true");
+    }
+  }
+})();
+</script>
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="#top">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#E2E2E0" stroke-width="1.4" stroke-linecap="round" aria-hidden="true">
+          <path d="M12 3v18M7 21h10M12 6l-7 3m7-3 7 3"/>
+          <path d="M5 9l-2.5 5h5L5 9zM19 9l-2.5 5h5L19 9z"/>
+        </svg>
+        <span><span class="brand-name">ميزان</span><span class="brand-sub">دليل القانون المصري</span></span>
+      </a>
+      <p>أسئلة وأجوبة مشروحة في القانون المصري، بسند من النص ومصدر موثّق، مع مواقف عملية في الاستيقاف والتفتيش.</p>
+    </div>
+    <nav aria-label="روابط سريعة">
+      <a href="#criminal">جنائي</a>
+      <a href="#civil">مدني</a>
+      <a href="#family">أحوال شخصية</a>
+      <a href="#commercial">تجاري</a>
+      <a href="#labor">عمل</a>
+      <a href="#rent">إيجار وعقاري</a>
+      <a href="#admin">إداري</a>
+      <a href="#situations">مواقف عملية</a>
+      <a href="#career">المحامي الناجح</a>
+      <a href="#about">عن الموقع</a>
+    </nav>
+    <div class="copy">© ٢٠٢٦ ميزان — دليل القانون المصري. جميع الحقوق محفوظة. هذا الموقع مادة تعليمية وليس استشارة قانونية؛ راجع النص الساري في الجريدة الرسمية واستشر محامياً قبل أي إجراء.</div>
+  </div>
+</footer>
+</body>
+</html>
